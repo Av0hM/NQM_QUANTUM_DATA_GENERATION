@@ -1,0 +1,141 @@
+{
+  "version": "documentation_validation_v1",
+  "package_version": "1.0.0rc1",
+  "baseline_revision": "ee25edc",
+  "source_baseline": "1569 passed in 15.83s",
+  "source_final": "1569 passed in 17.43s",
+  "installed_suite": "1569 passed in 14.52s",
+  "installed_scope": "Existing independently installed RC environment, pytest launched from /tmp with empty PYTHONPATH; existing subprocess fixture behavior retained. No fresh installation claimed.",
+  "installed_import": {
+    "module": "/tmp/xpookynet-release-rc1/lib/python3.14/site-packages/xpookynet_slocc/__init__.py",
+    "version": "1.0.0rc1",
+    "source_sha256": "e24c75cc8ccc3b8bc25f49627381ebb9559b40e46ce71fa1f01f66a1099d3d83"
+  },
+  "notebook_python_cells": 12,
+  "jupyter_kernel": "Not rerun; historical sandbox socket restriction remains unverified transport",
+  "documentation_checks": {
+    "static_checks": {
+      "documents": 45,
+      "relative_links": 521,
+      "python_blocks": 3,
+      "shell_blocks": 10,
+      "cli_syntax_examples": 15,
+      "mermaid_blocks": 9
+    },
+    "failures": [],
+    "mermaid_scope": "fences/declarations/delimiters only; not rendered",
+    "link_scope": "relative file targets; no external-link availability or anchor resolution claim",
+    "execution": {
+      "python_blocks_executed": 3,
+      "cli_backend": "installed executable",
+      "cli_version": "1.0.0rc1",
+      "accepted_rows": 58,
+      "classes": [
+        "BISEPARABLE_Q0",
+        "BISEPARABLE_Q1",
+        "BISEPARABLE_Q2",
+        "ENTANGLED",
+        "FULLY_SEPARABLE",
+        "GHZ",
+        "SEPARABLE",
+        "W"
+      ],
+      "fresh_resumed_fresh_scientific_rows_equal": true,
+      "csv_export": {
+        "exported_rows": 4
+      },
+      "audit_status": "WARN",
+      "verification": "PASS",
+      "rejection_diagnostics_equal": true,
+      "audit_path_policy": "absolute path; existing RC relative-path audit defect documented"
+    },
+    "status": "PASS"
+  },
+  "final_static_checks": {
+    "static_checks": {
+      "documents": 45,
+      "relative_links": 557,
+      "python_blocks": 3,
+      "shell_blocks": 10,
+      "cli_syntax_examples": 15,
+      "mermaid_blocks": 9
+    },
+    "failures": [],
+    "mermaid_scope": "fences/declarations/delimiters only; not rendered",
+    "link_scope": "relative file targets; no external-link availability or anchor resolution claim",
+    "status": "PASS"
+  },
+  "frozen_candidate_verification": {
+    "status": "PASS",
+    "verified_rows": 11871,
+    "classes": {
+      "SEPARABLE": 1668,
+      "ENTANGLED": 2315,
+      "FULLY_SEPARABLE": 1500,
+      "BISEPARABLE_Q2": 1167,
+      "BISEPARABLE_Q1": 1152,
+      "BISEPARABLE_Q0": 1150,
+      "GHZ": 1919,
+      "W": 1000
+    },
+    "rejected_attempts": 129,
+    "logical_hash": "3ee14900e7a0493f0b50266ee3b7e39087c8340813046ad0dc9e06120ae50e79",
+    "configuration_hash": "8b0f66cf2eb9defaafafc736eb77f4a540f5ad95e2fb4958e720127fced548d5",
+    "environment": {
+      "code_revision": null,
+      "code_revision_note": "Active research workspace is not a Git checkout",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.1",
+      "python": "3.14.8",
+      "qiskit": "2.6.1",
+      "software_version": "slocc_storage_v1",
+      "source_sha256": "09802874d7786ca62a5dc7e45bb74d6661df1088a84a1051c7af9f8b56f0a85a"
+    }
+  },
+  "preservation": {
+    "preserved_file_count": 1209,
+    "changed_protected_files": [],
+    "sibling_status_unchanged": true,
+    "sibling_head_unchanged": true,
+    "release_sha256": {
+      "releases/1.0.0rc1/xpookynet_slocc-1.0.0rc1-py3-none-any.whl": "ad67fd51d6796737fdfb0fef759b686559f49a97af9ab786c9b0918e143c4faa",
+      "releases/1.0.0rc1/xpookynet_slocc-1.0.0rc1.tar.gz": "2b604d188b40ab07f62c3ab2d6544ab4d662dd964a58df43d1664c6c682e4732"
+    },
+    "status": "PASS"
+  },
+  "release_checksum_manifest": "All 20 listed artifacts passed sha256sum -c",
+  "original_phase8_report_sha256": "8c5ac1322541d46376a18463a4c313a8f3e67971fbe660fa8203bf5389fcc0ab",
+  "known_issue": {
+    "relative_audit_path": "Reproduced existing RC relative-root/subpath failure; documented absolute-root workaround passes. Scientific package unchanged.",
+    "remediation": "Deferred reviewed source fix; historical guide/artifacts retained."
+  },
+  "limitations": [
+    "Mermaid syntax checked lexically, not rendered",
+    "Local file links checked; external availability and heading anchors not comprehensively checked",
+    "No new online installation, sdist build or large pilot",
+    "Scientific approval, license and final-release promotion remain pending"
+  ],
+  "package_module_count": 34,
+  "safe_changes": {
+    "modified_existing": [
+      "README.md",
+      ".gitignore"
+    ],
+    "added_categories": [
+      "architecture",
+      "research",
+      "mathematics",
+      "user-guide",
+      "developer",
+      "validation",
+      "professor"
+    ],
+    "new_tools": [
+      "scripts/document_source_inventory.py",
+      "scripts/document_computed_examples.py",
+      "scripts/check_documentation.py"
+    ],
+    "moves": [],
+    "deletions": []
+  }
+}

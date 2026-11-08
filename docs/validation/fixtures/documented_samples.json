@@ -1,0 +1,2902 @@
+{
+  "source_sha256": "e24c75cc8ccc3b8bc25f49627381ebb9559b40e46ce71fa1f01f66a1099d3d83",
+  "configuration": {
+    "master_seed": 123,
+    "jobs": [
+      {
+        "job_id": "e2",
+        "engine": "exploratory",
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 3,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 4,
+          "n_qubits": 2,
+          "topology_group": "G3"
+        },
+        "count": 1,
+        "max_requests": 1,
+        "start_index": 7,
+        "index_step": 1
+      },
+      {
+        "job_id": "w3",
+        "engine": "targeted",
+        "config": {
+          "amplitude_distribution": "uniform_amplitude_angles_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "vacuum_w",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 1,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "W"
+        },
+        "count": 1,
+        "max_requests": 1,
+        "start_index": 7,
+        "index_step": 1
+      }
+    ],
+    "rows_per_batch": 1,
+    "rows_per_shard": 2,
+    "row_group_size": 1,
+    "split_proportions": [
+      0.8,
+      0.1,
+      0.1
+    ],
+    "execution_backend": {
+      "statevector_backend": "qiskit",
+      "observables_backend": "bitmask"
+    }
+  },
+  "samples": [
+    {
+      "record": {
+        "schema_version": "circuit_sample_v1",
+        "generator_version": "exploratory_v1",
+        "sample_id": "exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc",
+        "master_seed": 123,
+        "sample_index": 7,
+        "config_digest": "4ade1f869a3ccd8a4ae61f27b5511df2ca48ff9b0061fbaad371c708926a216a",
+        "n_qubits": 2,
+        "initial_pauli_labels": [
+          "Y-",
+          "X-"
+        ],
+        "generator_engine": "exploratory",
+        "topology_group": "G3",
+        "angle_distribution_id": "uniform_0_2pi_v1",
+        "sampling_config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 3,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 4,
+          "n_qubits": 2,
+          "topology_group": "G3"
+        },
+        "rng_scheme": "PCG64_SeedSequence_u64_seed_index_sha256_config_v1",
+        "ordered_gate_sequence": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": 3.8900316139087123,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.37470129742688374,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 0.8790207558279807,
+            "target": 0,
+            "num_qubits": 2,
+            "control": 1
+          },
+          {
+            "name": "CRY",
+            "angle": 4.619412368340848,
+            "target": 1,
+            "num_qubits": 2,
+            "control": 0
+          },
+          {
+            "name": "CRZ",
+            "angle": 1.9139550403566132,
+            "target": 1,
+            "num_qubits": 2,
+            "control": 0
+          },
+          {
+            "name": "RZ",
+            "angle": 5.59771066611546,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.012294522081116,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "preparation_gate_count": 2,
+        "local_gate_count": 4,
+        "controlled_gate_count": 3,
+        "total_local_gate_count": 6,
+        "logical_circuit_depth": 6,
+        "interaction_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "selected_interaction_pair": null,
+        "simulation_validation": {
+          "status": "passed",
+          "dimension": 4,
+          "finite": true,
+          "norm_squared": 0.9999999999999999,
+          "normalization_residual": 1.1102230246251565e-16,
+          "absolute_tolerance": 1e-12
+        }
+      },
+      "statevector_real_imag": [
+        [
+          -0.07005949558386124,
+          -0.7543067533962143
+        ],
+        [
+          -0.14838129725009788,
+          0.09750261752057376
+        ],
+        [
+          0.25963178176749135,
+          -0.39987106880824225
+        ],
+        [
+          -0.31813117049199263,
+          -0.2570529977459879
+        ]
+      ],
+      "classification": {
+        "n_qubits": 2,
+        "validation_status": "ACCEPTED",
+        "verified_slocc_class": "ENTANGLED",
+        "provisional_class": null,
+        "concurrence": 0.4884754336956968,
+        "schmidt_singular_values": [
+          [
+            0.9676201856518906,
+            0.25241072940546844
+          ]
+        ],
+        "schmidt_rank_decisions": [
+          2
+        ],
+        "three_tangle": null,
+        "numerical_margins": {
+          "normalization_remaining": 9.998889776975375e-13,
+          "schmidt": [
+            {
+              "zero_remaining": -0.2524107294054542,
+              "nonzero_excess": 0.25241071940546844
+            }
+          ],
+          "concurrence": {
+            "zero_remaining": -0.48847543369566837,
+            "nonzero_excess": 0.4884754236956968
+          }
+        },
+        "certificate": {
+          "type": "DISCONNECTED_CIRCUIT",
+          "status": "VALIDATED",
+          "origin": "audited sample circuit; exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc",
+          "global_phase": 0.0,
+          "replay_match": "EXACT",
+          "zero_cuts_q0_first": [
+            false,
+            false
+          ],
+          "zero_hyperdeterminant": false,
+          "witness": {
+            "n_qubits": 2,
+            "operations": [
+              {
+                "name": "RX",
+                "angle": 1.5707963267948966,
+                "target": 0,
+                "num_qubits": 2,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": -1.5707963267948966,
+                "target": 1,
+                "num_qubits": 2,
+                "control": null
+              },
+              {
+                "name": "RX",
+                "angle": 3.8900316139087123,
+                "target": 0,
+                "num_qubits": 2,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 0.37470129742688374,
+                "target": 1,
+                "num_qubits": 2,
+                "control": null
+              },
+              {
+                "name": "CRY",
+                "angle": 0.8790207558279807,
+                "target": 0,
+                "num_qubits": 2,
+                "control": 1
+              },
+              {
+                "name": "CRY",
+                "angle": 4.619412368340848,
+                "target": 1,
+                "num_qubits": 2,
+                "control": 0
+              },
+              {
+                "name": "CRZ",
+                "angle": 1.9139550403566132,
+                "target": 1,
+                "num_qubits": 2,
+                "control": 0
+              },
+              {
+                "name": "RZ",
+                "angle": 5.59771066611546,
+                "target": 0,
+                "num_qubits": 2,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 4.012294522081116,
+                "target": 1,
+                "num_qubits": 2,
+                "control": null
+              }
+            ]
+          },
+          "witness_sha256": "85f1ce56249e8c82bbbbdc1f048a52754906fe1eadb7716be3d241bbe9030f5f"
+        },
+        "rejection_reason": null,
+        "diagnostics": {
+          "norm_squared": 0.9999999999999999,
+          "normalization_action": "NONE",
+          "schmidt_concurrence": 0.48847543369569696,
+          "concurrence_crosscheck_residual": 1.6653345369377348e-16
+        },
+        "policy": {
+          "normalization_tolerance": 1e-12,
+          "schmidt_zero_tolerance": 1.4210854715202004e-14,
+          "schmidt_nonzero_margin": 1e-08,
+          "concurrence_zero_tolerance": 2.842170943040401e-14,
+          "concurrence_nonzero_margin": 1e-08,
+          "tangle_zero_tolerance": 1.1368683772161603e-13,
+          "tangle_nonzero_margin": 1e-10,
+          "consistency_tolerance": 9.094947017729282e-13
+        },
+        "classifier_version": "pure_slocc_v1"
+      },
+      "pauli_reference": {
+        "n_qubits": 2,
+        "ordered_pauli_labels": [
+          "IX",
+          "IY",
+          "IZ",
+          "XI",
+          "XX",
+          "XY",
+          "XZ",
+          "YI",
+          "YX",
+          "YY",
+          "YZ",
+          "ZI",
+          "ZX",
+          "ZY",
+          "ZZ"
+        ],
+        "ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "expectations": [
+          -0.0859205394234375,
+          -0.625413155548707,
+          0.6023850898284213,
+          0.6111543033463995,
+          0.27734389009829025,
+          -0.511956193232477,
+          0.5225888007401998,
+          0.5860345017364503,
+          -0.3758817547977196,
+          -0.5873957959605614,
+          0.3093925853147328,
+          0.2108215618751752,
+          -0.16668491669718652,
+          0.15038916036855698,
+          0.482341392858813
+        ],
+        "maximum_imaginary_residual": 5.551115123125783e-17,
+        "minimum_expectation": -0.625413155548707,
+        "maximum_expectation": 0.6111543033463995,
+        "squared_expectation_sum": 2.9999999999999996,
+        "validation_status": "VALIDATED",
+        "rejection_reason": null,
+        "validation_diagnostics": {
+          "norm_squared": 0.9999999999999999,
+          "normalization_action": "NONE",
+          "clipping_action": "NONE",
+          "normalization_tolerance": 1e-12,
+          "imaginary_tolerance": 2.842170943040401e-14,
+          "range_tolerance": 1.028421709430404e-12,
+          "squared_sum_tolerance": 6.852651282915121e-12,
+          "whole_vector_check_performed": true,
+          "expected_squared_sum": 3,
+          "squared_sum_residual": 4.440892098500626e-16,
+          "squared_sum_margin": 6.8522071937052706e-12
+        },
+        "reference_version": "numpy_bitmask_pauli_v1"
+      },
+      "storage_record": {
+        "sample_id": "exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc",
+        "run_id": "walkthrough",
+        "sample_index": 7,
+        "attempt_index": null,
+        "master_seed": 123,
+        "n_qubits": 2,
+        "generator_engine": "exploratory",
+        "generator_version": "exploratory_v1",
+        "configuration_hash": "4ade1f869a3ccd8a4ae61f27b5511df2ca48ff9b0061fbaad371c708926a216a",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "initial_pauli_labels": [
+          "Y-",
+          "X-"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "basis_adaptation": null,
+        "ordered_gate_sequence": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": 3.8900316139087123,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.37470129742688374,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 0.8790207558279807,
+            "target": 0,
+            "num_qubits": 2,
+            "control": 1
+          },
+          {
+            "name": "CRY",
+            "angle": 4.619412368340848,
+            "target": 1,
+            "num_qubits": 2,
+            "control": 0
+          },
+          {
+            "name": "CRZ",
+            "angle": 1.9139550403566132,
+            "target": 1,
+            "num_qubits": 2,
+            "control": 0
+          },
+          {
+            "name": "RZ",
+            "angle": 5.59771066611546,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.012294522081116,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 6,
+        "local_gate_count": 4,
+        "controlled_gate_count": 3,
+        "interaction_edges": [
+          [
+            0,
+            1
+          ]
+        ],
+        "topology_group": "G3",
+        "preparation_family": null,
+        "angle_distribution_id": "uniform_0_2pi_v1",
+        "target_slocc_class": null,
+        "verified_slocc_class": "ENTANGLED",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "concurrence": 0.4884754336956968,
+        "three_tangle": null,
+        "schmidt_singular_values": [
+          [
+            0.9676201856518906,
+            0.25241072940546844
+          ]
+        ],
+        "certificate_type": "DISCONNECTED_CIRCUIT",
+        "certificate_version": null,
+        "certificate_validation_status": "VALIDATED",
+        "split": "train",
+        "state_group_id": null,
+        "split_group_key": "exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc",
+        "pauli_expectations": [
+          -0.0859205394234375,
+          -0.625413155548707,
+          0.6023850898284213,
+          0.6111543033463995,
+          0.27734389009829025,
+          -0.511956193232477,
+          0.5225888007401998,
+          0.5860345017364503,
+          -0.3758817547977196,
+          -0.5873957959605614,
+          0.3093925853147328,
+          0.2108215618751752,
+          -0.16668491669718652,
+          0.15038916036855698,
+          0.482341392858813
+        ],
+        "sampling_json": "{\"config\":{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"controlled_axes\":[\"X\",\"Y\",\"Z\"],\"controlled_gate_count\":3,\"interaction_pair\":null,\"local_axes\":[\"X\",\"Y\",\"Z\"],\"local_gate_count\":4,\"n_qubits\":2,\"topology_group\":\"G3\"},\"distributions\":null}",
+        "classification_json": "{\"certificate\":{\"global_phase\":0.0,\"origin\":\"audited sample circuit; exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8900316139087123,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":0.37470129742688374,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.8790207558279807,\"control\":1,\"name\":\"CRY\",\"num_qubits\":2,\"target\":0},{\"angle\":4.619412368340848,\"control\":0,\"name\":\"CRY\",\"num_qubits\":2,\"target\":1},{\"angle\":1.9139550403566132,\"control\":0,\"name\":\"CRZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.59771066611546,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.012294522081116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"85f1ce56249e8c82bbbbdc1f048a52754906fe1eadb7716be3d241bbe9030f5f\",\"zero_cuts_q0_first\":[false,false],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":0.4884754336956968,\"diagnostics\":{\"concurrence_crosscheck_residual\":1.6653345369377348e-16,\"norm_squared\":0.9999999999999999,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":0.48847543369569696},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":0.4884754236956968,\"zero_remaining\":-0.48847543369566837},\"normalization_remaining\":9.998889776975375e-13,\"schmidt\":[{\"nonzero_excess\":0.25241071940546844,\"zero_remaining\":-0.2524107294054542}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[2],\"schmidt_singular_values\":[[0.9676201856518906,0.25241072940546844]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"ENTANGLED\"}",
+        "certificate_json": "{\"global_phase\":0.0,\"origin\":\"audited sample circuit; exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8900316139087123,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":0.37470129742688374,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.8790207558279807,\"control\":1,\"name\":\"CRY\",\"num_qubits\":2,\"target\":0},{\"angle\":4.619412368340848,\"control\":0,\"name\":\"CRY\",\"num_qubits\":2,\"target\":1},{\"angle\":1.9139550403566132,\"control\":0,\"name\":\"CRZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.59771066611546,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.012294522081116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"85f1ce56249e8c82bbbbdc1f048a52754906fe1eadb7716be3d241bbe9030f5f\",\"zero_cuts_q0_first\":[false,false],\"zero_hyperdeterminant\":false}",
+        "pauli_validation_json": "{\"expectations\":[-0.0859205394234375,-0.625413155548707,0.6023850898284213,0.6111543033463995,0.27734389009829025,-0.511956193232477,0.5225888007401998,0.5860345017364503,-0.3758817547977196,-0.5873957959605614,0.3093925853147328,0.2108215618751752,-0.16668491669718652,0.15038916036855698,0.482341392858813],\"maximum_expectation\":0.6111543033463995,\"maximum_imaginary_residual\":5.551115123125783e-17,\"minimum_expectation\":-0.625413155548707,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":2.9999999999999996,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":0.9999999999999999,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.8522071937052706e-12,\"squared_sum_residual\":4.440892098500626e-16,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"config_digest\":\"4ade1f869a3ccd8a4ae61f27b5511df2ca48ff9b0061fbaad371c708926a216a\",\"controlled_gate_count\":3,\"generator_engine\":\"exploratory\",\"generator_version\":\"exploratory_v1\",\"initial_pauli_labels\":[\"Y-\",\"X-\"],\"interaction_edges\":[[0,1]],\"local_gate_count\":4,\"logical_circuit_depth\":6,\"master_seed\":123,\"n_qubits\":2,\"ordered_gate_sequence\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8900316139087123,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":0.37470129742688374,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.8790207558279807,\"control\":1,\"name\":\"CRY\",\"num_qubits\":2,\"target\":0},{\"angle\":4.619412368340848,\"control\":0,\"name\":\"CRY\",\"num_qubits\":2,\"target\":1},{\"angle\":1.9139550403566132,\"control\":0,\"name\":\"CRZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.59771066611546,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.012294522081116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"preparation_gate_count\":2,\"rng_scheme\":\"PCG64_SeedSequence_u64_seed_index_sha256_config_v1\",\"sample_id\":\"exploratory-317905153c0e3f9a4e603e66fad0174744d3219d855aaa3f58034090ab2c4ecc\",\"sample_index\":7,\"sampling_config\":{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"controlled_axes\":[\"X\",\"Y\",\"Z\"],\"controlled_gate_count\":3,\"interaction_pair\":null,\"local_axes\":[\"X\",\"Y\",\"Z\"],\"local_gate_count\":4,\"n_qubits\":2,\"topology_group\":\"G3\"},\"schema_version\":\"circuit_sample_v1\",\"selected_interaction_pair\":null,\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":4,\"finite\":true,\"norm_squared\":0.9999999999999999,\"normalization_residual\":1.1102230246251565e-16,\"status\":\"passed\"},\"topology_group\":\"G3\",\"total_local_gate_count\":6}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      }
+    },
+    {
+      "record": {
+        "schema_version": "circuit_sample_v1",
+        "generator_version": "targeted_v1",
+        "sample_id": "targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe",
+        "sample_index": 7,
+        "master_seed": 123,
+        "config_digest": "a67bc468b03eab10c14fce90987beaaf92ce9729e5099551d392d672ddb25b41",
+        "n_qubits": 3,
+        "generator_engine": "targeted",
+        "target_class": "W",
+        "verified_slocc_class": "W",
+        "family": "vacuum_w",
+        "initial_pauli_labels": [
+          "X-",
+          "X+",
+          "Z+"
+        ],
+        "initial_state_adaptation_policy": "explicit_inverse_to_zero_v1",
+        "initial_state_influence": "none in ideal model conditional on core/local parameters; initialization explicitly inverted",
+        "sampling_config": {
+          "amplitude_distribution": "uniform_amplitude_angles_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "vacuum_w",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 1,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "W"
+        },
+        "sampled_parameters": {
+          "permutation": [
+            2,
+            0,
+            1
+          ],
+          "amplitudes": [
+            0.9346478296161533,
+            0.19027037797500798,
+            0.2940404514867909,
+            0.061407090376484515
+          ],
+          "phases": [
+            1.957962424334796,
+            0.3180865610215073,
+            1.2907804030065686
+          ],
+          "amplitude_angles": [
+            0.3635289806619273,
+            1.006162536633631,
+            0.20587989601705148
+          ],
+          "local_euler_angles": [
+            2.1291768839009637,
+            4.3681777593738795,
+            4.887743138555749,
+            1.4498563054451952,
+            5.11858838077027,
+            5.2502336661163795,
+            6.240275942905661,
+            2.4801129297025764,
+            1.3747256553940532
+          ]
+        },
+        "sampling_distributions": {
+          "amplitude": "uniform_amplitude_angles_v1",
+          "phase": "uniform_0_2pi_v1",
+          "local_euler": "uniform_0_2pi_each_angle_v1",
+          "initial_pauli": "uniform_six_v1"
+        },
+        "rng_scheme": "PCG64_SeedSequence_seed_index_sha256_config_attempt_v1",
+        "attempt_index": 0,
+        "attempt_stream_digest": "1e8fbcb0c584b7d82bb72c3979bfa41216912fee2984aa8f3cd0d7a7ce384f55",
+        "operation_stages": {
+          "initial_preparation": [
+            {
+              "name": "RY",
+              "angle": -1.5707963267948966,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RY",
+              "angle": 1.5707963267948966,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            }
+          ],
+          "basis_adaptation": [
+            {
+              "name": "RY",
+              "angle": -1.5707963267948966,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RY",
+              "angle": 1.5707963267948966,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            }
+          ],
+          "targeted_preparation": [
+            {
+              "name": "RY",
+              "angle": 0.7270579613238546,
+              "target": 2,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "CRY",
+              "angle": 2.012325073267262,
+              "target": 0,
+              "num_qubits": 3,
+              "control": 2
+            },
+            {
+              "name": "CRX",
+              "angle": 3.141592653589793,
+              "target": 2,
+              "num_qubits": 3,
+              "control": 0
+            },
+            {
+              "name": "RZ",
+              "angle": 1.5707963267948966,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "CRY",
+              "angle": 0.41175979203410296,
+              "target": 1,
+              "num_qubits": 3,
+              "control": 0
+            },
+            {
+              "name": "CRX",
+              "angle": 3.141592653589793,
+              "target": 0,
+              "num_qubits": 3,
+              "control": 1
+            },
+            {
+              "name": "RZ",
+              "angle": 1.5707963267948966,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 1.957962424334796,
+              "target": 2,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 0.3180865610215073,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 1.2907804030065686,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            }
+          ],
+          "local_randomization": [
+            {
+              "name": "RZ",
+              "angle": 2.1291768839009637,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RY",
+              "angle": 4.3681777593738795,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 4.887743138555749,
+              "target": 0,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 1.4498563054451952,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RY",
+              "angle": 5.11858838077027,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 5.2502336661163795,
+              "target": 1,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 6.240275942905661,
+              "target": 2,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RY",
+              "angle": 2.4801129297025764,
+              "target": 2,
+              "num_qubits": 3,
+              "control": null
+            },
+            {
+              "name": "RZ",
+              "angle": 1.3747256553940532,
+              "target": 2,
+              "num_qubits": 3,
+              "control": null
+            }
+          ]
+        },
+        "ordered_gate_sequence": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.7270579613238546,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 2.012325073267262,
+            "target": 0,
+            "num_qubits": 3,
+            "control": 2
+          },
+          {
+            "name": "CRX",
+            "angle": 3.141592653589793,
+            "target": 2,
+            "num_qubits": 3,
+            "control": 0
+          },
+          {
+            "name": "RZ",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 0.41175979203410296,
+            "target": 1,
+            "num_qubits": 3,
+            "control": 0
+          },
+          {
+            "name": "CRX",
+            "angle": 3.141592653589793,
+            "target": 0,
+            "num_qubits": 3,
+            "control": 1
+          },
+          {
+            "name": "RZ",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.957962424334796,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.3180865610215073,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.2907804030065686,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 2.1291768839009637,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 4.3681777593738795,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.887743138555749,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.4498563054451952,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 5.11858838077027,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.2502336661163795,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 6.240275942905661,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 2.4801129297025764,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.3747256553940532,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          }
+        ],
+        "preparation_gate_count": 2,
+        "local_gate_count": 17,
+        "controlled_gate_count": 4,
+        "total_local_gate_count": 19,
+        "logical_circuit_depth": 12,
+        "interaction_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "simulation_validation": {
+          "status": "passed",
+          "dimension": 8,
+          "finite": true,
+          "norm_squared": 1.0,
+          "normalization_residual": 0.0,
+          "absolute_tolerance": 1e-12
+        },
+        "classification": {
+          "n_qubits": 3,
+          "validation_status": "ACCEPTED",
+          "verified_slocc_class": "W",
+          "provisional_class": null,
+          "concurrence": null,
+          "schmidt_singular_values": [
+            [
+              0.9982644233599614,
+              0.05889092505474827
+            ],
+            [
+              0.9997685961963444,
+              0.02151171912217461
+            ],
+            [
+              0.9983599834214866,
+              0.057248087327433334
+            ]
+          ],
+          "schmidt_rank_decisions": [
+            2,
+            2,
+            2
+          ],
+          "three_tangle": 1.5515838457795457e-17,
+          "numerical_margins": {
+            "normalization_remaining": 1e-12,
+            "schmidt": [
+              {
+                "zero_remaining": -0.05889092505473406,
+                "nonzero_excess": 0.05889091505474827
+              },
+              {
+                "zero_remaining": -0.0215117191221604,
+                "nonzero_excess": 0.021511709122174608
+              },
+              {
+                "zero_remaining": -0.05724808732741912,
+                "nonzero_excess": 0.05724807732743333
+              }
+            ],
+            "three_tangle": {
+              "zero_remaining": 1.1367132188315824e-13,
+              "nonzero_excess": -9.999998448416155e-11
+            }
+          },
+          "certificate": {
+            "type": "W_ROTATION_TEMPLATE_V1",
+            "status": "VALIDATED",
+            "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0",
+            "replay_match": "EXACT",
+            "analytical_state_residual": 1.666057181596149e-16,
+            "analytical_state_tolerance": 9.094947017729282e-13,
+            "zero_cuts_q0_first": [
+              false,
+              false,
+              false
+            ],
+            "zero_hyperdeterminant": true,
+            "proof": "vacuum plus three nonzero single excitations; approved template; permutations and local unitaries",
+            "fixed_constant_semantics": "pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay",
+            "witness": {
+              "type": "W_ROTATION_TEMPLATE_V1",
+              "initial_pauli_labels": [
+                "X-",
+                "X+",
+                "Z+"
+              ],
+              "amplitudes": [
+                0.9346478296161533,
+                0.19027037797500798,
+                0.2940404514867909,
+                0.061407090376484515
+              ],
+              "phases": [
+                1.957962424334796,
+                0.3180865610215073,
+                1.2907804030065686
+              ],
+              "permutation": [
+                2,
+                0,
+                1
+              ],
+              "local_operations": [
+                {
+                  "name": "RZ",
+                  "angle": 2.1291768839009637,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 4.3681777593738795,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 4.887743138555749,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.4498563054451952,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 5.11858838077027,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 5.2502336661163795,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 6.240275942905661,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 2.4801129297025764,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.3747256553940532,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                }
+              ],
+              "operations": [
+                {
+                  "name": "RY",
+                  "angle": -1.5707963267948966,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 1.5707963267948966,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": -1.5707963267948966,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 1.5707963267948966,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 0.7270579613238546,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "CRY",
+                  "angle": 2.012325073267262,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": 2
+                },
+                {
+                  "name": "CRX",
+                  "angle": 3.141592653589793,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": 0
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.5707963267948966,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "CRY",
+                  "angle": 0.41175979203410296,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": 0
+                },
+                {
+                  "name": "CRX",
+                  "angle": 3.141592653589793,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": 1
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.5707963267948966,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.957962424334796,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 0.3180865610215073,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.2907804030065686,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 2.1291768839009637,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 4.3681777593738795,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 4.887743138555749,
+                  "target": 0,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.4498563054451952,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 5.11858838077027,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 5.2502336661163795,
+                  "target": 1,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 6.240275942905661,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RY",
+                  "angle": 2.4801129297025764,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                },
+                {
+                  "name": "RZ",
+                  "angle": 1.3747256553940532,
+                  "target": 2,
+                  "num_qubits": 3,
+                  "control": null
+                }
+              ],
+              "family": "vacuum_w",
+              "boundary_margin": 0.03,
+              "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0"
+            },
+            "witness_sha256": "c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b"
+          },
+          "rejection_reason": null,
+          "diagnostics": {
+            "norm_squared": 1.0,
+            "normalization_action": "NONE"
+          },
+          "policy": {
+            "normalization_tolerance": 1e-12,
+            "schmidt_zero_tolerance": 1.4210854715202004e-14,
+            "schmidt_nonzero_margin": 1e-08,
+            "concurrence_zero_tolerance": 2.842170943040401e-14,
+            "concurrence_nonzero_margin": 1e-08,
+            "tangle_zero_tolerance": 1.1368683772161603e-13,
+            "tangle_nonzero_margin": 1e-10,
+            "consistency_tolerance": 9.094947017729282e-13
+          },
+          "classifier_version": "pure_slocc_v1"
+        },
+        "pauli_reference": {
+          "n_qubits": 3,
+          "ordered_pauli_labels": [
+            "IIX",
+            "IIY",
+            "IIZ",
+            "IXI",
+            "IXX",
+            "IXY",
+            "IXZ",
+            "IYI",
+            "IYX",
+            "IYY",
+            "IYZ",
+            "IZI",
+            "IZX",
+            "IZY",
+            "IZZ",
+            "XII",
+            "XIX",
+            "XIY",
+            "XIZ",
+            "XXI",
+            "XXX",
+            "XXY",
+            "XXZ",
+            "XYI",
+            "XYX",
+            "XYY",
+            "XYZ",
+            "XZI",
+            "XZX",
+            "XZY",
+            "XZZ",
+            "YII",
+            "YIX",
+            "YIY",
+            "YIZ",
+            "YXI",
+            "YXX",
+            "YXY",
+            "YXZ",
+            "YYI",
+            "YYX",
+            "YYY",
+            "YYZ",
+            "YZI",
+            "YZX",
+            "YZY",
+            "YZZ",
+            "ZII",
+            "ZIX",
+            "ZIY",
+            "ZIZ",
+            "ZXI",
+            "ZXX",
+            "ZXY",
+            "ZXZ",
+            "ZYI",
+            "ZYX",
+            "ZYY",
+            "ZYZ",
+            "ZZI",
+            "ZZX",
+            "ZZY",
+            "ZZZ"
+          ],
+          "ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+          "expectations": [
+            0.2353510641326589,
+            0.6876298164125774,
+            -0.67672051837246,
+            -0.44996762782025373,
+            -0.08793286544324147,
+            -0.29435826753419986,
+            0.32653202759079,
+            0.8417960427361081,
+            0.1982974465649061,
+            0.5930806535190372,
+            -0.5577322789862081,
+            0.2950565991035544,
+            0.09810928231730706,
+            0.18782509101102268,
+            -0.20372559525440845,
+            -0.1989270219159669,
+            -0.023634240758603306,
+            -0.21746275642910146,
+            0.06500005169974171,
+            0.08338534833106721,
+            0.015939168341812915,
+            0.0940666156151819,
+            -0.025338337979380492,
+            -0.16481794498655677,
+            -0.014802687200835128,
+            -0.17867556638063642,
+            0.053220285918288604,
+            -0.0773386750106918,
+            -0.010899744764251554,
+            -0.0836922359848683,
+            0.028834632617064253,
+            0.7170203212282733,
+            0.10326687275971869,
+            0.4875817028560753,
+            -0.5270342566532327,
+            -0.3369225353418274,
+            -0.032887740549589,
+            -0.22289069009165363,
+            0.2569069399031914,
+            0.597600985998678,
+            0.0890637726773349,
+            0.4152127811891555,
+            -0.43018507000468875,
+            0.20867928942570585,
+            0.046241058642079676,
+            0.1288276893143066,
+            -0.1650464807982857,
+            -0.6582123432513918,
+            -0.23806117593174278,
+            -0.4470570423107141,
+            0.4340722454111114,
+            0.2824432514311672,
+            0.09583359835838084,
+            0.17708747687994408,
+            -0.20691777111259468,
+            -0.5631002560315672,
+            -0.19742840113537563,
+            -0.39456310483437673,
+            0.36197890675296257,
+            -0.19005645384299075,
+            -0.0966323006118057,
+            -0.11874819362720054,
+            0.12429484008265007
+          ],
+          "maximum_imaginary_residual": 5.551115123125783e-17,
+          "minimum_expectation": -0.67672051837246,
+          "maximum_expectation": 0.8417960427361081,
+          "squared_expectation_sum": 7.000000000000003,
+          "validation_status": "VALIDATED",
+          "rejection_reason": null,
+          "validation_diagnostics": {
+            "norm_squared": 1.0,
+            "normalization_action": "NONE",
+            "clipping_action": "NONE",
+            "normalization_tolerance": 1e-12,
+            "imaginary_tolerance": 2.842170943040401e-14,
+            "range_tolerance": 1.028421709430404e-12,
+            "squared_sum_tolerance": 1.7581135388237907e-11,
+            "whole_vector_check_performed": true,
+            "expected_squared_sum": 7,
+            "squared_sum_residual": 2.6645352591003757e-15,
+            "squared_sum_margin": 1.7578470852978807e-11
+          },
+          "reference_version": "numpy_bitmask_pauli_v1"
+        },
+        "targeted_validation": {
+          "analytical_state_residual": 1.666057181596149e-16,
+          "invariant_residual": 1.5515838457795457e-17,
+          "invariant_name": "three_tangle",
+          "expected_invariant": 0.0,
+          "actual_invariant": 1.5515838457795457e-17
+        },
+        "acceptance_status": "ACCEPTED",
+        "rejection_reason": null,
+        "attempt_history": [
+          {
+            "attempt_index": 0,
+            "stream_digest": "1e8fbcb0c584b7d82bb72c3979bfa41216912fee2984aa8f3cd0d7a7ce384f55",
+            "status": "ACCEPTED",
+            "reason": null,
+            "initial_pauli_labels": [
+              "X-",
+              "X+",
+              "Z+"
+            ],
+            "sampled_parameters": {
+              "permutation": [
+                2,
+                0,
+                1
+              ],
+              "amplitudes": [
+                0.9346478296161533,
+                0.19027037797500798,
+                0.2940404514867909,
+                0.061407090376484515
+              ],
+              "phases": [
+                1.957962424334796,
+                0.3180865610215073,
+                1.2907804030065686
+              ],
+              "amplitude_angles": [
+                0.3635289806619273,
+                1.006162536633631,
+                0.20587989601705148
+              ],
+              "local_euler_angles": [
+                2.1291768839009637,
+                4.3681777593738795,
+                4.887743138555749,
+                1.4498563054451952,
+                5.11858838077027,
+                5.2502336661163795,
+                6.240275942905661,
+                2.4801129297025764,
+                1.3747256553940532
+              ]
+            },
+            "ordered_gate_sequence": [
+              {
+                "name": "RY",
+                "angle": -1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": -1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 0.7270579613238546,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "CRY",
+                "angle": 2.012325073267262,
+                "target": 0,
+                "num_qubits": 3,
+                "control": 2
+              },
+              {
+                "name": "CRX",
+                "angle": 3.141592653589793,
+                "target": 2,
+                "num_qubits": 3,
+                "control": 0
+              },
+              {
+                "name": "RZ",
+                "angle": 1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "CRY",
+                "angle": 0.41175979203410296,
+                "target": 1,
+                "num_qubits": 3,
+                "control": 0
+              },
+              {
+                "name": "CRX",
+                "angle": 3.141592653589793,
+                "target": 0,
+                "num_qubits": 3,
+                "control": 1
+              },
+              {
+                "name": "RZ",
+                "angle": 1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.957962424334796,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 0.3180865610215073,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.2907804030065686,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 2.1291768839009637,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 4.3681777593738795,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 4.887743138555749,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.4498563054451952,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 5.11858838077027,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 5.2502336661163795,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 6.240275942905661,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 2.4801129297025764,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.3747256553940532,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              }
+            ],
+            "classification": {
+              "n_qubits": 3,
+              "validation_status": "ACCEPTED",
+              "verified_slocc_class": "W",
+              "provisional_class": null,
+              "concurrence": null,
+              "schmidt_singular_values": [
+                [
+                  0.9982644233599614,
+                  0.05889092505474827
+                ],
+                [
+                  0.9997685961963444,
+                  0.02151171912217461
+                ],
+                [
+                  0.9983599834214866,
+                  0.057248087327433334
+                ]
+              ],
+              "schmidt_rank_decisions": [
+                2,
+                2,
+                2
+              ],
+              "three_tangle": 1.5515838457795457e-17,
+              "numerical_margins": {
+                "normalization_remaining": 1e-12,
+                "schmidt": [
+                  {
+                    "zero_remaining": -0.05889092505473406,
+                    "nonzero_excess": 0.05889091505474827
+                  },
+                  {
+                    "zero_remaining": -0.0215117191221604,
+                    "nonzero_excess": 0.021511709122174608
+                  },
+                  {
+                    "zero_remaining": -0.05724808732741912,
+                    "nonzero_excess": 0.05724807732743333
+                  }
+                ],
+                "three_tangle": {
+                  "zero_remaining": 1.1367132188315824e-13,
+                  "nonzero_excess": -9.999998448416155e-11
+                }
+              },
+              "certificate": {
+                "type": "W_ROTATION_TEMPLATE_V1",
+                "status": "VALIDATED",
+                "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0",
+                "replay_match": "EXACT",
+                "analytical_state_residual": 1.666057181596149e-16,
+                "analytical_state_tolerance": 9.094947017729282e-13,
+                "zero_cuts_q0_first": [
+                  false,
+                  false,
+                  false
+                ],
+                "zero_hyperdeterminant": true,
+                "proof": "vacuum plus three nonzero single excitations; approved template; permutations and local unitaries",
+                "fixed_constant_semantics": "pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay",
+                "witness": {
+                  "type": "W_ROTATION_TEMPLATE_V1",
+                  "initial_pauli_labels": [
+                    "X-",
+                    "X+",
+                    "Z+"
+                  ],
+                  "amplitudes": [
+                    0.9346478296161533,
+                    0.19027037797500798,
+                    0.2940404514867909,
+                    0.061407090376484515
+                  ],
+                  "phases": [
+                    1.957962424334796,
+                    0.3180865610215073,
+                    1.2907804030065686
+                  ],
+                  "permutation": [
+                    2,
+                    0,
+                    1
+                  ],
+                  "local_operations": [
+                    {
+                      "name": "RZ",
+                      "angle": 2.1291768839009637,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 4.3681777593738795,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 4.887743138555749,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.4498563054451952,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 5.11858838077027,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 5.2502336661163795,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 6.240275942905661,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 2.4801129297025764,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.3747256553940532,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    }
+                  ],
+                  "operations": [
+                    {
+                      "name": "RY",
+                      "angle": -1.5707963267948966,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 1.5707963267948966,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": -1.5707963267948966,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 1.5707963267948966,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 0.7270579613238546,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "CRY",
+                      "angle": 2.012325073267262,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": 2
+                    },
+                    {
+                      "name": "CRX",
+                      "angle": 3.141592653589793,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": 0
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.5707963267948966,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "CRY",
+                      "angle": 0.41175979203410296,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": 0
+                    },
+                    {
+                      "name": "CRX",
+                      "angle": 3.141592653589793,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": 1
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.5707963267948966,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.957962424334796,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 0.3180865610215073,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.2907804030065686,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 2.1291768839009637,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 4.3681777593738795,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 4.887743138555749,
+                      "target": 0,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.4498563054451952,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 5.11858838077027,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 5.2502336661163795,
+                      "target": 1,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 6.240275942905661,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RY",
+                      "angle": 2.4801129297025764,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    },
+                    {
+                      "name": "RZ",
+                      "angle": 1.3747256553940532,
+                      "target": 2,
+                      "num_qubits": 3,
+                      "control": null
+                    }
+                  ],
+                  "family": "vacuum_w",
+                  "boundary_margin": 0.03,
+                  "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0"
+                },
+                "witness_sha256": "c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b"
+              },
+              "rejection_reason": null,
+              "diagnostics": {
+                "norm_squared": 1.0,
+                "normalization_action": "NONE"
+              },
+              "policy": {
+                "normalization_tolerance": 1e-12,
+                "schmidt_zero_tolerance": 1.4210854715202004e-14,
+                "schmidt_nonzero_margin": 1e-08,
+                "concurrence_zero_tolerance": 2.842170943040401e-14,
+                "concurrence_nonzero_margin": 1e-08,
+                "tangle_zero_tolerance": 1.1368683772161603e-13,
+                "tangle_nonzero_margin": 1e-10,
+                "consistency_tolerance": 9.094947017729282e-13
+              },
+              "classifier_version": "pure_slocc_v1"
+            },
+            "targeted_validation": {
+              "analytical_state_residual": 1.666057181596149e-16,
+              "invariant_residual": 1.5515838457795457e-17,
+              "invariant_name": "three_tangle",
+              "expected_invariant": 0.0,
+              "actual_invariant": 1.5515838457795457e-17
+            },
+            "pauli_reference_status": "VALIDATED",
+            "pauli_reference_reason": null
+          }
+        ],
+        "attempt_counts": {
+          "attempted": 1,
+          "accepted": 1,
+          "rejected": 0,
+          "rejection_reasons": {}
+        },
+        "attempt_budget_exhausted": false
+      },
+      "statevector_real_imag": [
+        [
+          -0.023078219730220978,
+          -0.12270286267480393
+        ],
+        [
+          0.3048972288240859,
+          -0.05608951437816079
+        ],
+        [
+          0.09047440381865768,
+          0.03179043041491054
+        ],
+        [
+          -0.07925449263606194,
+          0.20909173598376563
+        ],
+        [
+          0.26362128733694984,
+          0.1362638671749511
+        ],
+        [
+          -0.02874628695844611,
+          0.6685364428368311
+        ],
+        [
+          -0.16829172933111552,
+          0.14306908845391542
+        ],
+        [
+          -0.4236843393970375,
+          -0.25490298721987525
+        ]
+      ],
+      "classification": {
+        "n_qubits": 3,
+        "validation_status": "ACCEPTED",
+        "verified_slocc_class": "W",
+        "provisional_class": null,
+        "concurrence": null,
+        "schmidt_singular_values": [
+          [
+            0.9982644233599614,
+            0.05889092505474827
+          ],
+          [
+            0.9997685961963444,
+            0.02151171912217461
+          ],
+          [
+            0.9983599834214866,
+            0.057248087327433334
+          ]
+        ],
+        "schmidt_rank_decisions": [
+          2,
+          2,
+          2
+        ],
+        "three_tangle": 1.5515838457795457e-17,
+        "numerical_margins": {
+          "normalization_remaining": 1e-12,
+          "schmidt": [
+            {
+              "zero_remaining": -0.05889092505473406,
+              "nonzero_excess": 0.05889091505474827
+            },
+            {
+              "zero_remaining": -0.0215117191221604,
+              "nonzero_excess": 0.021511709122174608
+            },
+            {
+              "zero_remaining": -0.05724808732741912,
+              "nonzero_excess": 0.05724807732743333
+            }
+          ],
+          "three_tangle": {
+            "zero_remaining": 1.1367132188315824e-13,
+            "nonzero_excess": -9.999998448416155e-11
+          }
+        },
+        "certificate": {
+          "type": "W_ROTATION_TEMPLATE_V1",
+          "status": "VALIDATED",
+          "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0",
+          "replay_match": "EXACT",
+          "analytical_state_residual": 1.666057181596149e-16,
+          "analytical_state_tolerance": 9.094947017729282e-13,
+          "zero_cuts_q0_first": [
+            false,
+            false,
+            false
+          ],
+          "zero_hyperdeterminant": true,
+          "proof": "vacuum plus three nonzero single excitations; approved template; permutations and local unitaries",
+          "fixed_constant_semantics": "pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay",
+          "witness": {
+            "type": "W_ROTATION_TEMPLATE_V1",
+            "initial_pauli_labels": [
+              "X-",
+              "X+",
+              "Z+"
+            ],
+            "amplitudes": [
+              0.9346478296161533,
+              0.19027037797500798,
+              0.2940404514867909,
+              0.061407090376484515
+            ],
+            "phases": [
+              1.957962424334796,
+              0.3180865610215073,
+              1.2907804030065686
+            ],
+            "permutation": [
+              2,
+              0,
+              1
+            ],
+            "local_operations": [
+              {
+                "name": "RZ",
+                "angle": 2.1291768839009637,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 4.3681777593738795,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 4.887743138555749,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.4498563054451952,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 5.11858838077027,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 5.2502336661163795,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 6.240275942905661,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 2.4801129297025764,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.3747256553940532,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              }
+            ],
+            "operations": [
+              {
+                "name": "RY",
+                "angle": -1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": -1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 0.7270579613238546,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "CRY",
+                "angle": 2.012325073267262,
+                "target": 0,
+                "num_qubits": 3,
+                "control": 2
+              },
+              {
+                "name": "CRX",
+                "angle": 3.141592653589793,
+                "target": 2,
+                "num_qubits": 3,
+                "control": 0
+              },
+              {
+                "name": "RZ",
+                "angle": 1.5707963267948966,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "CRY",
+                "angle": 0.41175979203410296,
+                "target": 1,
+                "num_qubits": 3,
+                "control": 0
+              },
+              {
+                "name": "CRX",
+                "angle": 3.141592653589793,
+                "target": 0,
+                "num_qubits": 3,
+                "control": 1
+              },
+              {
+                "name": "RZ",
+                "angle": 1.5707963267948966,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.957962424334796,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 0.3180865610215073,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.2907804030065686,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 2.1291768839009637,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 4.3681777593738795,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 4.887743138555749,
+                "target": 0,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.4498563054451952,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 5.11858838077027,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 5.2502336661163795,
+                "target": 1,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 6.240275942905661,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RY",
+                "angle": 2.4801129297025764,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              },
+              {
+                "name": "RZ",
+                "angle": 1.3747256553940532,
+                "target": 2,
+                "num_qubits": 3,
+                "control": null
+              }
+            ],
+            "family": "vacuum_w",
+            "boundary_margin": 0.03,
+            "origin": "targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0"
+          },
+          "witness_sha256": "c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b"
+        },
+        "rejection_reason": null,
+        "diagnostics": {
+          "norm_squared": 1.0,
+          "normalization_action": "NONE"
+        },
+        "policy": {
+          "normalization_tolerance": 1e-12,
+          "schmidt_zero_tolerance": 1.4210854715202004e-14,
+          "schmidt_nonzero_margin": 1e-08,
+          "concurrence_zero_tolerance": 2.842170943040401e-14,
+          "concurrence_nonzero_margin": 1e-08,
+          "tangle_zero_tolerance": 1.1368683772161603e-13,
+          "tangle_nonzero_margin": 1e-10,
+          "consistency_tolerance": 9.094947017729282e-13
+        },
+        "classifier_version": "pure_slocc_v1"
+      },
+      "pauli_reference": {
+        "n_qubits": 3,
+        "ordered_pauli_labels": [
+          "IIX",
+          "IIY",
+          "IIZ",
+          "IXI",
+          "IXX",
+          "IXY",
+          "IXZ",
+          "IYI",
+          "IYX",
+          "IYY",
+          "IYZ",
+          "IZI",
+          "IZX",
+          "IZY",
+          "IZZ",
+          "XII",
+          "XIX",
+          "XIY",
+          "XIZ",
+          "XXI",
+          "XXX",
+          "XXY",
+          "XXZ",
+          "XYI",
+          "XYX",
+          "XYY",
+          "XYZ",
+          "XZI",
+          "XZX",
+          "XZY",
+          "XZZ",
+          "YII",
+          "YIX",
+          "YIY",
+          "YIZ",
+          "YXI",
+          "YXX",
+          "YXY",
+          "YXZ",
+          "YYI",
+          "YYX",
+          "YYY",
+          "YYZ",
+          "YZI",
+          "YZX",
+          "YZY",
+          "YZZ",
+          "ZII",
+          "ZIX",
+          "ZIY",
+          "ZIZ",
+          "ZXI",
+          "ZXX",
+          "ZXY",
+          "ZXZ",
+          "ZYI",
+          "ZYX",
+          "ZYY",
+          "ZYZ",
+          "ZZI",
+          "ZZX",
+          "ZZY",
+          "ZZZ"
+        ],
+        "ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "expectations": [
+          0.2353510641326589,
+          0.6876298164125774,
+          -0.67672051837246,
+          -0.44996762782025373,
+          -0.08793286544324147,
+          -0.29435826753419986,
+          0.32653202759079,
+          0.8417960427361081,
+          0.1982974465649061,
+          0.5930806535190372,
+          -0.5577322789862081,
+          0.2950565991035544,
+          0.09810928231730706,
+          0.18782509101102268,
+          -0.20372559525440845,
+          -0.1989270219159669,
+          -0.023634240758603306,
+          -0.21746275642910146,
+          0.06500005169974171,
+          0.08338534833106721,
+          0.015939168341812915,
+          0.0940666156151819,
+          -0.025338337979380492,
+          -0.16481794498655677,
+          -0.014802687200835128,
+          -0.17867556638063642,
+          0.053220285918288604,
+          -0.0773386750106918,
+          -0.010899744764251554,
+          -0.0836922359848683,
+          0.028834632617064253,
+          0.7170203212282733,
+          0.10326687275971869,
+          0.4875817028560753,
+          -0.5270342566532327,
+          -0.3369225353418274,
+          -0.032887740549589,
+          -0.22289069009165363,
+          0.2569069399031914,
+          0.597600985998678,
+          0.0890637726773349,
+          0.4152127811891555,
+          -0.43018507000468875,
+          0.20867928942570585,
+          0.046241058642079676,
+          0.1288276893143066,
+          -0.1650464807982857,
+          -0.6582123432513918,
+          -0.23806117593174278,
+          -0.4470570423107141,
+          0.4340722454111114,
+          0.2824432514311672,
+          0.09583359835838084,
+          0.17708747687994408,
+          -0.20691777111259468,
+          -0.5631002560315672,
+          -0.19742840113537563,
+          -0.39456310483437673,
+          0.36197890675296257,
+          -0.19005645384299075,
+          -0.0966323006118057,
+          -0.11874819362720054,
+          0.12429484008265007
+        ],
+        "maximum_imaginary_residual": 5.551115123125783e-17,
+        "minimum_expectation": -0.67672051837246,
+        "maximum_expectation": 0.8417960427361081,
+        "squared_expectation_sum": 7.000000000000003,
+        "validation_status": "VALIDATED",
+        "rejection_reason": null,
+        "validation_diagnostics": {
+          "norm_squared": 1.0,
+          "normalization_action": "NONE",
+          "clipping_action": "NONE",
+          "normalization_tolerance": 1e-12,
+          "imaginary_tolerance": 2.842170943040401e-14,
+          "range_tolerance": 1.028421709430404e-12,
+          "squared_sum_tolerance": 1.7581135388237907e-11,
+          "whole_vector_check_performed": true,
+          "expected_squared_sum": 7,
+          "squared_sum_residual": 2.6645352591003757e-15,
+          "squared_sum_margin": 1.7578470852978807e-11
+        },
+        "reference_version": "numpy_bitmask_pauli_v1"
+      },
+      "storage_record": {
+        "sample_id": "targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe",
+        "run_id": "walkthrough",
+        "sample_index": 7,
+        "attempt_index": 0,
+        "master_seed": 123,
+        "n_qubits": 3,
+        "generator_engine": "targeted",
+        "generator_version": "targeted_v1",
+        "configuration_hash": "a67bc468b03eab10c14fce90987beaaf92ce9729e5099551d392d672ddb25b41",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "initial_pauli_labels": [
+          "X-",
+          "X+",
+          "Z+"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          }
+        ],
+        "basis_adaptation": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          }
+        ],
+        "ordered_gate_sequence": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.7270579613238546,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 2.012325073267262,
+            "target": 0,
+            "num_qubits": 3,
+            "control": 2
+          },
+          {
+            "name": "CRX",
+            "angle": 3.141592653589793,
+            "target": 2,
+            "num_qubits": 3,
+            "control": 0
+          },
+          {
+            "name": "RZ",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "CRY",
+            "angle": 0.41175979203410296,
+            "target": 1,
+            "num_qubits": 3,
+            "control": 0
+          },
+          {
+            "name": "CRX",
+            "angle": 3.141592653589793,
+            "target": 0,
+            "num_qubits": 3,
+            "control": 1
+          },
+          {
+            "name": "RZ",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.957962424334796,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.3180865610215073,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.2907804030065686,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 2.1291768839009637,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 4.3681777593738795,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.887743138555749,
+            "target": 0,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.4498563054451952,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 5.11858838077027,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.2502336661163795,
+            "target": 1,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 6.240275942905661,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 2.4801129297025764,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.3747256553940532,
+            "target": 2,
+            "num_qubits": 3,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 12,
+        "local_gate_count": 17,
+        "controlled_gate_count": 4,
+        "interaction_edges": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "topology_group": null,
+        "preparation_family": "vacuum_w",
+        "angle_distribution_id": null,
+        "target_slocc_class": "W",
+        "verified_slocc_class": "W",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "concurrence": null,
+        "three_tangle": 1.5515838457795457e-17,
+        "schmidt_singular_values": [
+          [
+            0.9982644233599614,
+            0.05889092505474827
+          ],
+          [
+            0.9997685961963444,
+            0.02151171912217461
+          ],
+          [
+            0.9983599834214866,
+            0.057248087327433334
+          ]
+        ],
+        "certificate_type": "W_ROTATION_TEMPLATE_V1",
+        "certificate_version": "W_ROTATION_TEMPLATE_V1",
+        "certificate_validation_status": "VALIDATED",
+        "split": "train",
+        "state_group_id": null,
+        "split_group_key": "targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe",
+        "pauli_expectations": [
+          0.2353510641326589,
+          0.6876298164125774,
+          -0.67672051837246,
+          -0.44996762782025373,
+          -0.08793286544324147,
+          -0.29435826753419986,
+          0.32653202759079,
+          0.8417960427361081,
+          0.1982974465649061,
+          0.5930806535190372,
+          -0.5577322789862081,
+          0.2950565991035544,
+          0.09810928231730706,
+          0.18782509101102268,
+          -0.20372559525440845,
+          -0.1989270219159669,
+          -0.023634240758603306,
+          -0.21746275642910146,
+          0.06500005169974171,
+          0.08338534833106721,
+          0.015939168341812915,
+          0.0940666156151819,
+          -0.025338337979380492,
+          -0.16481794498655677,
+          -0.014802687200835128,
+          -0.17867556638063642,
+          0.053220285918288604,
+          -0.0773386750106918,
+          -0.010899744764251554,
+          -0.0836922359848683,
+          0.028834632617064253,
+          0.7170203212282733,
+          0.10326687275971869,
+          0.4875817028560753,
+          -0.5270342566532327,
+          -0.3369225353418274,
+          -0.032887740549589,
+          -0.22289069009165363,
+          0.2569069399031914,
+          0.597600985998678,
+          0.0890637726773349,
+          0.4152127811891555,
+          -0.43018507000468875,
+          0.20867928942570585,
+          0.046241058642079676,
+          0.1288276893143066,
+          -0.1650464807982857,
+          -0.6582123432513918,
+          -0.23806117593174278,
+          -0.4470570423107141,
+          0.4340722454111114,
+          0.2824432514311672,
+          0.09583359835838084,
+          0.17708747687994408,
+          -0.20691777111259468,
+          -0.5631002560315672,
+          -0.19742840113537563,
+          -0.39456310483437673,
+          0.36197890675296257,
+          -0.19005645384299075,
+          -0.0966323006118057,
+          -0.11874819362720054,
+          0.12429484008265007
+        ],
+        "sampling_json": "{\"config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"vacuum_w\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":1,\"max_attempts\":3,\"n_qubits\":3,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"W\"},\"distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"}}",
+        "classification_json": "{\"certificate\":{\"analytical_state_residual\":1.666057181596149e-16,\"analytical_state_tolerance\":9.094947017729282e-13,\"fixed_constant_semantics\":\"pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay\",\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"proof\":\"vacuum plus three nonzero single excitations; approved template; permutations and local unitaries\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"W_ROTATION_TEMPLATE_V1\",\"witness\":{\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"boundary_margin\":0.03,\"family\":\"vacuum_w\",\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"local_operations\":[{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686],\"type\":\"W_ROTATION_TEMPLATE_V1\"},\"witness_sha256\":\"c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b\",\"zero_cuts_q0_first\":[false,false,false],\"zero_hyperdeterminant\":true},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":null,\"diagnostics\":{\"norm_squared\":1.0,\"normalization_action\":\"NONE\"},\"n_qubits\":3,\"numerical_margins\":{\"normalization_remaining\":1e-12,\"schmidt\":[{\"nonzero_excess\":0.05889091505474827,\"zero_remaining\":-0.05889092505473406},{\"nonzero_excess\":0.021511709122174608,\"zero_remaining\":-0.0215117191221604},{\"nonzero_excess\":0.05724807732743333,\"zero_remaining\":-0.05724808732741912}],\"three_tangle\":{\"nonzero_excess\":-9.999998448416155e-11,\"zero_remaining\":1.1367132188315824e-13}},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[2,2,2],\"schmidt_singular_values\":[[0.9982644233599614,0.05889092505474827],[0.9997685961963444,0.02151171912217461],[0.9983599834214866,0.057248087327433334]],\"three_tangle\":1.5515838457795457e-17,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"W\"}",
+        "certificate_json": "{\"analytical_state_residual\":1.666057181596149e-16,\"analytical_state_tolerance\":9.094947017729282e-13,\"fixed_constant_semantics\":\"pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay\",\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"proof\":\"vacuum plus three nonzero single excitations; approved template; permutations and local unitaries\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"W_ROTATION_TEMPLATE_V1\",\"witness\":{\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"boundary_margin\":0.03,\"family\":\"vacuum_w\",\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"local_operations\":[{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686],\"type\":\"W_ROTATION_TEMPLATE_V1\"},\"witness_sha256\":\"c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b\",\"zero_cuts_q0_first\":[false,false,false],\"zero_hyperdeterminant\":true}",
+        "pauli_validation_json": "{\"expectations\":[0.2353510641326589,0.6876298164125774,-0.67672051837246,-0.44996762782025373,-0.08793286544324147,-0.29435826753419986,0.32653202759079,0.8417960427361081,0.1982974465649061,0.5930806535190372,-0.5577322789862081,0.2950565991035544,0.09810928231730706,0.18782509101102268,-0.20372559525440845,-0.1989270219159669,-0.023634240758603306,-0.21746275642910146,0.06500005169974171,0.08338534833106721,0.015939168341812915,0.0940666156151819,-0.025338337979380492,-0.16481794498655677,-0.014802687200835128,-0.17867556638063642,0.053220285918288604,-0.0773386750106918,-0.010899744764251554,-0.0836922359848683,0.028834632617064253,0.7170203212282733,0.10326687275971869,0.4875817028560753,-0.5270342566532327,-0.3369225353418274,-0.032887740549589,-0.22289069009165363,0.2569069399031914,0.597600985998678,0.0890637726773349,0.4152127811891555,-0.43018507000468875,0.20867928942570585,0.046241058642079676,0.1288276893143066,-0.1650464807982857,-0.6582123432513918,-0.23806117593174278,-0.4470570423107141,0.4340722454111114,0.2824432514311672,0.09583359835838084,0.17708747687994408,-0.20691777111259468,-0.5631002560315672,-0.19742840113537563,-0.39456310483437673,0.36197890675296257,-0.19005645384299075,-0.0966323006118057,-0.11874819362720054,0.12429484008265007],\"maximum_expectation\":0.8417960427361081,\"maximum_imaginary_residual\":5.551115123125783e-17,\"minimum_expectation\":-0.67672051837246,\"n_qubits\":3,\"ordered_pauli_labels\":[\"IIX\",\"IIY\",\"IIZ\",\"IXI\",\"IXX\",\"IXY\",\"IXZ\",\"IYI\",\"IYX\",\"IYY\",\"IYZ\",\"IZI\",\"IZX\",\"IZY\",\"IZZ\",\"XII\",\"XIX\",\"XIY\",\"XIZ\",\"XXI\",\"XXX\",\"XXY\",\"XXZ\",\"XYI\",\"XYX\",\"XYY\",\"XYZ\",\"XZI\",\"XZX\",\"XZY\",\"XZZ\",\"YII\",\"YIX\",\"YIY\",\"YIZ\",\"YXI\",\"YXX\",\"YXY\",\"YXZ\",\"YYI\",\"YYX\",\"YYY\",\"YYZ\",\"YZI\",\"YZX\",\"YZY\",\"YZZ\",\"ZII\",\"ZIX\",\"ZIY\",\"ZIZ\",\"ZXI\",\"ZXX\",\"ZXY\",\"ZXZ\",\"ZYI\",\"ZYX\",\"ZYY\",\"ZYZ\",\"ZZI\",\"ZZX\",\"ZZY\",\"ZZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":7.000000000000003,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":7,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":1.7578470852978807e-11,\"squared_sum_residual\":2.6645352591003757e-15,\"squared_sum_tolerance\":1.7581135388237907e-11,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"acceptance_status\":\"ACCEPTED\",\"attempt_budget_exhausted\":false,\"attempt_counts\":{\"accepted\":1,\"attempted\":1,\"rejected\":0,\"rejection_reasons\":{}},\"attempt_history\":[{\"attempt_index\":0,\"classification\":{\"certificate\":{\"analytical_state_residual\":1.666057181596149e-16,\"analytical_state_tolerance\":9.094947017729282e-13,\"fixed_constant_semantics\":\"pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay\",\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"proof\":\"vacuum plus three nonzero single excitations; approved template; permutations and local unitaries\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"W_ROTATION_TEMPLATE_V1\",\"witness\":{\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"boundary_margin\":0.03,\"family\":\"vacuum_w\",\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"local_operations\":[{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686],\"type\":\"W_ROTATION_TEMPLATE_V1\"},\"witness_sha256\":\"c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b\",\"zero_cuts_q0_first\":[false,false,false],\"zero_hyperdeterminant\":true},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":null,\"diagnostics\":{\"norm_squared\":1.0,\"normalization_action\":\"NONE\"},\"n_qubits\":3,\"numerical_margins\":{\"normalization_remaining\":1e-12,\"schmidt\":[{\"nonzero_excess\":0.05889091505474827,\"zero_remaining\":-0.05889092505473406},{\"nonzero_excess\":0.021511709122174608,\"zero_remaining\":-0.0215117191221604},{\"nonzero_excess\":0.05724807732743333,\"zero_remaining\":-0.05724808732741912}],\"three_tangle\":{\"nonzero_excess\":-9.999998448416155e-11,\"zero_remaining\":1.1367132188315824e-13}},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[2,2,2],\"schmidt_singular_values\":[[0.9982644233599614,0.05889092505474827],[0.9997685961963444,0.02151171912217461],[0.9983599834214866,0.057248087327433334]],\"three_tangle\":1.5515838457795457e-17,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"W\"},\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"ordered_gate_sequence\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"pauli_reference_reason\":null,\"pauli_reference_status\":\"VALIDATED\",\"reason\":null,\"sampled_parameters\":{\"amplitude_angles\":[0.3635289806619273,1.006162536633631,0.20587989601705148],\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"local_euler_angles\":[2.1291768839009637,4.3681777593738795,4.887743138555749,1.4498563054451952,5.11858838077027,5.2502336661163795,6.240275942905661,2.4801129297025764,1.3747256553940532],\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686]},\"status\":\"ACCEPTED\",\"stream_digest\":\"1e8fbcb0c584b7d82bb72c3979bfa41216912fee2984aa8f3cd0d7a7ce384f55\",\"targeted_validation\":{\"actual_invariant\":1.5515838457795457e-17,\"analytical_state_residual\":1.666057181596149e-16,\"expected_invariant\":0.0,\"invariant_name\":\"three_tangle\",\"invariant_residual\":1.5515838457795457e-17}}],\"attempt_index\":0,\"attempt_stream_digest\":\"1e8fbcb0c584b7d82bb72c3979bfa41216912fee2984aa8f3cd0d7a7ce384f55\",\"classification\":{\"certificate\":{\"analytical_state_residual\":1.666057181596149e-16,\"analytical_state_tolerance\":9.094947017729282e-13,\"fixed_constant_semantics\":\"pi and pi/2 in canonical CNOT slots denote exact ideal constants, represented by float64 for Qiskit replay\",\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"proof\":\"vacuum plus three nonzero single excitations; approved template; permutations and local unitaries\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"W_ROTATION_TEMPLATE_V1\",\"witness\":{\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"boundary_margin\":0.03,\"family\":\"vacuum_w\",\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"local_operations\":[{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"origin\":\"targeted_v1; targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe; attempt 0\",\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686],\"type\":\"W_ROTATION_TEMPLATE_V1\"},\"witness_sha256\":\"c07ad087dbf4b304c46e1283adaacd48c7847bf5463ccb60908d92b439a2a60b\",\"zero_cuts_q0_first\":[false,false,false],\"zero_hyperdeterminant\":true},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":null,\"diagnostics\":{\"norm_squared\":1.0,\"normalization_action\":\"NONE\"},\"n_qubits\":3,\"numerical_margins\":{\"normalization_remaining\":1e-12,\"schmidt\":[{\"nonzero_excess\":0.05889091505474827,\"zero_remaining\":-0.05889092505473406},{\"nonzero_excess\":0.021511709122174608,\"zero_remaining\":-0.0215117191221604},{\"nonzero_excess\":0.05724807732743333,\"zero_remaining\":-0.05724808732741912}],\"three_tangle\":{\"nonzero_excess\":-9.999998448416155e-11,\"zero_remaining\":1.1367132188315824e-13}},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[2,2,2],\"schmidt_singular_values\":[[0.9982644233599614,0.05889092505474827],[0.9997685961963444,0.02151171912217461],[0.9983599834214866,0.057248087327433334]],\"three_tangle\":1.5515838457795457e-17,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"W\"},\"config_digest\":\"a67bc468b03eab10c14fce90987beaaf92ce9729e5099551d392d672ddb25b41\",\"controlled_gate_count\":4,\"family\":\"vacuum_w\",\"generator_engine\":\"targeted\",\"generator_version\":\"targeted_v1\",\"initial_pauli_labels\":[\"X-\",\"X+\",\"Z+\"],\"initial_state_adaptation_policy\":\"explicit_inverse_to_zero_v1\",\"initial_state_influence\":\"none in ideal model conditional on core/local parameters; initialization explicitly inverted\",\"interaction_edges\":[[0,1],[0,2]],\"local_gate_count\":17,\"logical_circuit_depth\":12,\"master_seed\":123,\"n_qubits\":3,\"operation_stages\":{\"basis_adaptation\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0}],\"initial_preparation\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1}],\"local_randomization\":[{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"targeted_preparation\":[{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1}]},\"ordered_gate_sequence\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":0.7270579613238546,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":2.012325073267262,\"control\":2,\"name\":\"CRY\",\"num_qubits\":3,\"target\":0},{\"angle\":3.141592653589793,\"control\":0,\"name\":\"CRX\",\"num_qubits\":3,\"target\":2},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":0.41175979203410296,\"control\":0,\"name\":\"CRY\",\"num_qubits\":3,\"target\":1},{\"angle\":3.141592653589793,\"control\":1,\"name\":\"CRX\",\"num_qubits\":3,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":1.957962424334796,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":0.3180865610215073,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.2907804030065686,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":2.1291768839009637,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":4.3681777593738795,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":0},{\"angle\":4.887743138555749,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":0},{\"angle\":1.4498563054451952,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":5.11858838077027,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":1},{\"angle\":5.2502336661163795,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":1},{\"angle\":6.240275942905661,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2},{\"angle\":2.4801129297025764,\"control\":null,\"name\":\"RY\",\"num_qubits\":3,\"target\":2},{\"angle\":1.3747256553940532,\"control\":null,\"name\":\"RZ\",\"num_qubits\":3,\"target\":2}],\"pauli_reference\":{\"expectations\":[0.2353510641326589,0.6876298164125774,-0.67672051837246,-0.44996762782025373,-0.08793286544324147,-0.29435826753419986,0.32653202759079,0.8417960427361081,0.1982974465649061,0.5930806535190372,-0.5577322789862081,0.2950565991035544,0.09810928231730706,0.18782509101102268,-0.20372559525440845,-0.1989270219159669,-0.023634240758603306,-0.21746275642910146,0.06500005169974171,0.08338534833106721,0.015939168341812915,0.0940666156151819,-0.025338337979380492,-0.16481794498655677,-0.014802687200835128,-0.17867556638063642,0.053220285918288604,-0.0773386750106918,-0.010899744764251554,-0.0836922359848683,0.028834632617064253,0.7170203212282733,0.10326687275971869,0.4875817028560753,-0.5270342566532327,-0.3369225353418274,-0.032887740549589,-0.22289069009165363,0.2569069399031914,0.597600985998678,0.0890637726773349,0.4152127811891555,-0.43018507000468875,0.20867928942570585,0.046241058642079676,0.1288276893143066,-0.1650464807982857,-0.6582123432513918,-0.23806117593174278,-0.4470570423107141,0.4340722454111114,0.2824432514311672,0.09583359835838084,0.17708747687994408,-0.20691777111259468,-0.5631002560315672,-0.19742840113537563,-0.39456310483437673,0.36197890675296257,-0.19005645384299075,-0.0966323006118057,-0.11874819362720054,0.12429484008265007],\"maximum_expectation\":0.8417960427361081,\"maximum_imaginary_residual\":5.551115123125783e-17,\"minimum_expectation\":-0.67672051837246,\"n_qubits\":3,\"ordered_pauli_labels\":[\"IIX\",\"IIY\",\"IIZ\",\"IXI\",\"IXX\",\"IXY\",\"IXZ\",\"IYI\",\"IYX\",\"IYY\",\"IYZ\",\"IZI\",\"IZX\",\"IZY\",\"IZZ\",\"XII\",\"XIX\",\"XIY\",\"XIZ\",\"XXI\",\"XXX\",\"XXY\",\"XXZ\",\"XYI\",\"XYX\",\"XYY\",\"XYZ\",\"XZI\",\"XZX\",\"XZY\",\"XZZ\",\"YII\",\"YIX\",\"YIY\",\"YIZ\",\"YXI\",\"YXX\",\"YXY\",\"YXZ\",\"YYI\",\"YYX\",\"YYY\",\"YYZ\",\"YZI\",\"YZX\",\"YZY\",\"YZZ\",\"ZII\",\"ZIX\",\"ZIY\",\"ZIZ\",\"ZXI\",\"ZXX\",\"ZXY\",\"ZXZ\",\"ZYI\",\"ZYX\",\"ZYY\",\"ZYZ\",\"ZZI\",\"ZZX\",\"ZZY\",\"ZZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":7.000000000000003,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":7,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":1.7578470852978807e-11,\"squared_sum_residual\":2.6645352591003757e-15,\"squared_sum_tolerance\":1.7581135388237907e-11,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"},\"preparation_gate_count\":2,\"rejection_reason\":null,\"rng_scheme\":\"PCG64_SeedSequence_seed_index_sha256_config_attempt_v1\",\"sample_id\":\"targeted-5ce4c5366607a7f249d7a028b16e70048ea970318e7ac5c4c794be540adcd1fe\",\"sample_index\":7,\"sampled_parameters\":{\"amplitude_angles\":[0.3635289806619273,1.006162536633631,0.20587989601705148],\"amplitudes\":[0.9346478296161533,0.19027037797500798,0.2940404514867909,0.061407090376484515],\"local_euler_angles\":[2.1291768839009637,4.3681777593738795,4.887743138555749,1.4498563054451952,5.11858838077027,5.2502336661163795,6.240275942905661,2.4801129297025764,1.3747256553940532],\"permutation\":[2,0,1],\"phases\":[1.957962424334796,0.3180865610215073,1.2907804030065686]},\"sampling_config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"vacuum_w\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":1,\"max_attempts\":3,\"n_qubits\":3,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"W\"},\"sampling_distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"},\"schema_version\":\"circuit_sample_v1\",\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":8,\"finite\":true,\"norm_squared\":1.0,\"normalization_residual\":0.0,\"status\":\"passed\"},\"target_class\":\"W\",\"targeted_validation\":{\"actual_invariant\":1.5515838457795457e-17,\"analytical_state_residual\":1.666057181596149e-16,\"expected_invariant\":0.0,\"invariant_name\":\"three_tangle\",\"invariant_residual\":1.5515838457795457e-17},\"total_local_gate_count\":19,\"verified_slocc_class\":\"W\"}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      }
+    }
+  ],
+  "verification": {
+    "status": "PASS",
+    "rows": 2
+  }
+}

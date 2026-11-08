@@ -8,6 +8,10 @@ build/
 dist/
 data/slocc_generation/
 *.parquet
-
+docs/professor
 # Local generated runs (never commit production data)
 datasets/
+
+# Documentation quickstart outputs (when run from the checkout)
+/runs/
+/checkpoint-runs/
