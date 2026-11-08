@@ -1,0 +1,14 @@
+{
+  "version": "slocc_feature_access_v1",
+  "inputs": ["observed_values", "observed_mask", "n_qubits", "ordering_version", "mask_version"],
+  "targets_separate": ["hidden_indices", "hidden_ideal_pauli_values"],
+  "evaluation_only": ["verified_slocc_class", "concurrence", "three_tangle", "schmidt_singular_values"],
+  "audit_only": ["sample_id", "generator_engine", "preparation_family", "initial_pauli_labels", "basis_adaptation", "ordered_gate_sequence", "certificate_json", "sampling_json", "validation_metrics"],
+  "examples": [
+    {"n_qubits": 2, "regime": "individual_ideal_observables", "observed_labels": ["IZ", "ZI", "XX"]},
+    {"n_qubits": 2, "regime": "local_measurement_settings", "settings": ["XZ", "YY"]},
+    {"n_qubits": 3, "regime": "individual_ideal_observables", "observed_labels": ["IIX", "IIZ", "ZZI", "XXX"]},
+    {"n_qubits": 3, "regime": "local_measurement_settings", "settings": ["XYZ", "ZZZ"]}
+  ],
+  "interpretation": "Zero-filled hidden feature positions require the explicit mask; zero is a valid observed expectation. Export features() only, never dataclass internals. Targets are separately accessed by hidden_targets(). Local settings return compatible lower-order correlators in canonical ordering. Ideal expectations only, not shot data."
+}

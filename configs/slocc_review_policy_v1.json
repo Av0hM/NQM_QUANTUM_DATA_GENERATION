@@ -1,0 +1,15 @@
+{
+  "version": "slocc_review_v1",
+  "fidelity_thresholds": [0.99, 0.995, 0.999, 0.9995, 0.9999],
+  "identity_infidelity_tolerance": 1e-12,
+  "replay_absolute_tolerance": 1e-10,
+  "candidate_widths": [0.125, 0.25, 0.5],
+  "candidate_cap": 128,
+  "fixture_seed": 8101,
+  "duplicate_fixture_pairs": 96,
+  "depth_bin_width": 5,
+  "fail_conditions": ["SCIENTIFIC_INTEGRITY", "STORAGE_INTEGRITY", "REPRODUCIBILITY", "KNOWN_CROSS_SPLIT_IDENTITY", "KNOWN_LINEAGE_CROSS_SPLIT", "MISSING_CLASS", "CRASH_REGRESSION", "TARGET_LEAKAGE"],
+  "warnings": ["INDEPENDENT_CLOSE_NEIGHBORS", "RESTRICTED_FAMILIES", "APPROXIMATE_SEARCH", "LIMITED_DOMAIN_TRANSFER", "UNCALIBRATED_MILLION_SCALE_AUDIT"],
+  "production_authorized": false,
+  "threshold_rationale": "Nested descriptive fidelity levels; identity tolerance retained from Phase 8. Replay 1e-10 is diagnostic only and does not modify scientific acceptance. Search widths assess sensitivity, not tune acceptance."
+}

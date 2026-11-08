@@ -1,0 +1,51 @@
+{
+  "master_seed": 20261107,
+  "rows_per_batch": 8,
+  "rows_per_shard": 32,
+  "row_group_size": 8,
+  "split_proportions": [
+    0.8,
+    0.1,
+    0.1
+  ],
+  "jobs": [
+    {
+      "job_id": "exploratory_2q",
+      "engine": "exploratory",
+      "config": {
+        "n_qubits": 2,
+        "topology_group": "G3",
+        "local_gate_count": 8,
+        "controlled_gate_count": 4
+      },
+      "count": 20,
+      "start_index": 0,
+      "max_requests": 20
+    },
+    {
+      "job_id": "targeted_w",
+      "engine": "targeted",
+      "config": {
+        "amplitude_distribution": "uniform_amplitude_angles_v1",
+        "boundary_margin": 0.03,
+        "dirichlet_alpha": 1.0,
+        "family": "vacuum_w",
+        "initial_pauli_policy": "uniform",
+        "local_rotation_layers": 1,
+        "max_attempts": 3,
+        "n_qubits": 3,
+        "phase_distribution": "uniform_0_2pi_v1",
+        "qubit_permutation": null,
+        "strength_strata": 20,
+        "target_class": "W"
+      },
+      "count": 10,
+      "start_index": 0,
+      "max_requests": 30
+    }
+  ],
+  "execution_backend": {
+    "statevector_backend": "qiskit",
+    "observables_backend": "bitmask"
+  }
+}

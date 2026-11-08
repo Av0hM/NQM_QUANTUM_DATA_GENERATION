@@ -1,0 +1,231 @@
+{
+  "held_out_states": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "held_out_states"
+    },
+    "counts": {
+      "train": {
+        "SEPARABLE": 1357,
+        "ENTANGLED": 1821,
+        "FULLY_SEPARABLE": 1196,
+        "BISEPARABLE_Q2": 937,
+        "BISEPARABLE_Q1": 934,
+        "BISEPARABLE_Q0": 901,
+        "GHZ": 1511,
+        "W": 802
+      },
+      "validation": {
+        "SEPARABLE": 164,
+        "ENTANGLED": 271,
+        "FULLY_SEPARABLE": 167,
+        "BISEPARABLE_Q0": 126,
+        "BISEPARABLE_Q1": 121,
+        "BISEPARABLE_Q2": 125,
+        "GHZ": 210,
+        "W": 103
+      },
+      "test": {
+        "SEPARABLE": 147,
+        "ENTANGLED": 223,
+        "FULLY_SEPARABLE": 137,
+        "BISEPARABLE_Q0": 123,
+        "BISEPARABLE_Q1": 97,
+        "BISEPARABLE_Q2": 105,
+        "GHZ": 198,
+        "W": 95
+      }
+    },
+    "assignment_digest": "79a2c56b5bf14c4aed58083a4a106aabee01a8c9e70c8c6872503335ceed6819",
+    "test_classes_absent_training": []
+  },
+  "vacuum_w_holdout": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "held_out_family",
+      "held_out_families": [
+        "vacuum_w"
+      ]
+    },
+    "counts": {
+      "train": {
+        "SEPARABLE": 1504,
+        "ENTANGLED": 2044,
+        "FULLY_SEPARABLE": 1333,
+        "BISEPARABLE_Q2": 1042,
+        "BISEPARABLE_Q1": 1031,
+        "BISEPARABLE_Q0": 1024,
+        "GHZ": 1709,
+        "W": 446
+      },
+      "validation": {
+        "SEPARABLE": 164,
+        "ENTANGLED": 271,
+        "FULLY_SEPARABLE": 167,
+        "BISEPARABLE_Q0": 126,
+        "BISEPARABLE_Q1": 121,
+        "BISEPARABLE_Q2": 125,
+        "GHZ": 210,
+        "W": 54
+      },
+      "test": {
+        "W": 500
+      }
+    },
+    "assignment_digest": "620bbd17738984f04c73d2b6abebe3815d8e9e0e9ceb23e01a993cc45874ba01",
+    "test_classes_absent_training": []
+  },
+  "single_w_holdout": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "held_out_family",
+      "held_out_families": [
+        "single_excitation_w"
+      ]
+    },
+    "counts": {
+      "train": {
+        "SEPARABLE": 1504,
+        "ENTANGLED": 2044,
+        "FULLY_SEPARABLE": 1333,
+        "BISEPARABLE_Q2": 1042,
+        "BISEPARABLE_Q1": 1031,
+        "BISEPARABLE_Q0": 1024,
+        "GHZ": 1709,
+        "W": 451
+      },
+      "validation": {
+        "SEPARABLE": 164,
+        "ENTANGLED": 271,
+        "FULLY_SEPARABLE": 167,
+        "BISEPARABLE_Q0": 126,
+        "BISEPARABLE_Q1": 121,
+        "BISEPARABLE_Q2": 125,
+        "GHZ": 210,
+        "W": 49
+      },
+      "test": {
+        "W": 500
+      }
+    },
+    "assignment_digest": "503be3742b6d96fe1ed628d05000e3c4d6cea63a175f1224587165740045b276",
+    "test_classes_absent_training": []
+  },
+  "generalized_ghz_holdout": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "held_out_family",
+      "held_out_families": [
+        "generalized_ghz"
+      ]
+    },
+    "counts": {
+      "train": {
+        "SEPARABLE": 1504,
+        "ENTANGLED": 2044,
+        "FULLY_SEPARABLE": 1333,
+        "BISEPARABLE_Q2": 1042,
+        "BISEPARABLE_Q1": 1031,
+        "BISEPARABLE_Q0": 1024,
+        "GHZ": 809,
+        "W": 897
+      },
+      "validation": {
+        "SEPARABLE": 164,
+        "ENTANGLED": 271,
+        "FULLY_SEPARABLE": 167,
+        "BISEPARABLE_Q0": 126,
+        "BISEPARABLE_Q1": 121,
+        "BISEPARABLE_Q2": 125,
+        "GHZ": 110,
+        "W": 103
+      },
+      "test": {
+        "GHZ": 1000
+      }
+    },
+    "assignment_digest": "d86e22bcd8b09dfcfec4e6d93fc91682fb2ca046b4a0c69f54033a3ac60f2352",
+    "test_classes_absent_training": []
+  },
+  "exploratory_to_targeted": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "domain_transfer",
+      "training_engine": "exploratory"
+    },
+    "counts": {
+      "train": {
+        "SEPARABLE": 601,
+        "ENTANGLED": 1148,
+        "FULLY_SEPARABLE": 436,
+        "BISEPARABLE_Q2": 148,
+        "BISEPARABLE_Q1": 137,
+        "BISEPARABLE_Q0": 135,
+        "GHZ": 809
+      },
+      "validation": {
+        "SEPARABLE": 67,
+        "ENTANGLED": 167,
+        "FULLY_SEPARABLE": 64,
+        "BISEPARABLE_Q0": 15,
+        "BISEPARABLE_Q1": 15,
+        "BISEPARABLE_Q2": 19,
+        "GHZ": 110
+      },
+      "test": {
+        "SEPARABLE": 1000,
+        "ENTANGLED": 1000,
+        "FULLY_SEPARABLE": 1000,
+        "BISEPARABLE_Q0": 1000,
+        "BISEPARABLE_Q1": 1000,
+        "BISEPARABLE_Q2": 1000,
+        "W": 1000,
+        "GHZ": 1000
+      }
+    },
+    "assignment_digest": "4e9d56a6eaf83542a83ebab80cd9a46fea42fda128b737e022e68b6e28981cfd",
+    "test_classes_absent_training": [
+      "W"
+    ]
+  },
+  "targeted_to_exploratory": {
+    "policy": {
+      "version": "slocc_evaluation_v1",
+      "mode": "domain_transfer",
+      "training_engine": "targeted"
+    },
+    "counts": {
+      "test": {
+        "SEPARABLE": 668,
+        "ENTANGLED": 1315,
+        "FULLY_SEPARABLE": 500,
+        "BISEPARABLE_Q2": 167,
+        "BISEPARABLE_Q1": 152,
+        "BISEPARABLE_Q0": 150,
+        "GHZ": 919
+      },
+      "validation": {
+        "SEPARABLE": 97,
+        "ENTANGLED": 104,
+        "FULLY_SEPARABLE": 103,
+        "BISEPARABLE_Q0": 111,
+        "BISEPARABLE_Q1": 106,
+        "BISEPARABLE_Q2": 106,
+        "W": 103,
+        "GHZ": 100
+      },
+      "train": {
+        "SEPARABLE": 903,
+        "ENTANGLED": 896,
+        "FULLY_SEPARABLE": 897,
+        "BISEPARABLE_Q0": 889,
+        "BISEPARABLE_Q1": 894,
+        "BISEPARABLE_Q2": 894,
+        "W": 897,
+        "GHZ": 900
+      }
+    },
+    "assignment_digest": "5390e35766f93d8ddb12d37db31f54d660b9cf34cf5b93124fe3f8ea560f89bc",
+    "test_classes_absent_training": []
+  }
+}

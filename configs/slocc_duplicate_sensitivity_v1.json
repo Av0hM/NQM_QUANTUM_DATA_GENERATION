@@ -1,0 +1,10 @@
+{
+  "version": "slocc_duplicate_sensitivity_v1",
+  "fingerprint_decimals": [2, 6, 10],
+  "block_width": 0.25,
+  "shifted": [false, true],
+  "known_pairs": 96,
+  "seed": 8101,
+  "fidelity_threshold": 0.999,
+  "interpretation": "Supplementary diagnostic only. Neither the Phase 8 policy nor the Phase 8.1 acceptance thresholds are changed."
+}

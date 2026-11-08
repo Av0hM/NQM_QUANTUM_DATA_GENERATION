@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xpookynet-slocc"
+version = "1.0.0rc1"
+description = "Verified ideal pure-state quantum circuit and SLOCC dataset generation"
+readme = "README.md"
+requires-python = ">=3.11,<3.15"
+dependencies = ["numpy>=2.2,<3", "qiskit>=2.2,<3", "pyarrow>=20,<30"]
+classifiers = ["Development Status :: 4 - Beta", "Programming Language :: Python :: 3", "Operating System :: POSIX :: Linux", "Topic :: Scientific/Engineering :: Physics"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "build>=1.2,<2", "setuptools>=75", "wheel>=0.45"]
+notebooks = ["jupyterlab>=4,<5", "ipykernel>=6,<8", "nbclient>=0.10,<1", "nbformat>=5,<6", "matplotlib>=3.9,<4", "pandas>=2.2,<4"]
+visualization = ["matplotlib>=3.9,<4", "pandas>=2.2,<4"]
+
+[project.scripts]
+xpookynet-slocc = "xpookynet_slocc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["xpookynet_slocc*"]
+
+[tool.setuptools.package-data]
+xpookynet_slocc = ["examples/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/slocc_generation"]

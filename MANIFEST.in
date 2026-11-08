@@ -1,0 +1,14 @@
+include README.md pyproject.toml
+recursive-include src/xpookynet_slocc *.py *.json
+recursive-include docs/standalone *.md *.json *.txt
+recursive-include tests/slocc_generation *.py *.json
+# Historical review tests need frozen, nondistributable audit evidence in the research checkout.
+exclude tests/slocc_generation/test_release_readiness.py
+include scripts/audit_slocc_phase8.py
+prune datasets
+prune data
+prune releases
+prune build
+prune .venv
+prune notebooks
+global-exclude __pycache__ *.py[cod] *.parquet .DS_Store

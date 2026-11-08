@@ -1,0 +1,749 @@
+[
+  {
+    "ids": [
+      "exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e",
+      "targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2"
+    ],
+    "pauli_fidelity": 0.9990223097708136,
+    "statevector_overlap_squared": 0.9990223097708139,
+    "fidelity_residual": 2.220446049250313e-16,
+    "replayed_pauli_max_errors": [
+      2.1887200831019365e-18,
+      1.1102230246251565e-16
+    ],
+    "interpretation": "C_INDEPENDENT_SAMPLING_NEIGHBORS",
+    "shared_explicit_lineage": false,
+    "same_sample_identity": false,
+    "cross_split": true,
+    "independence_limit": "Distinct deterministic sample identities and no declared shared lineage; not a proof of statistical independence or exhaustive ancestry.",
+    "records": [
+      {
+        "sample_id": "exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e",
+        "run_id": "pilot",
+        "generator_engine": "exploratory",
+        "generator_version": "exploratory_v1",
+        "configuration_hash": "3b2776e98637cb9bf8c4f0a9528931448e1e7811ffc33948c4f4e5c22b6be3cb",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "sample_index": 1110,
+        "attempt_index": null,
+        "master_seed": 20261107,
+        "n_qubits": 2,
+        "initial_pauli_labels": [
+          "X+",
+          "Z+"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "basis_adaptation": null,
+        "ordered_gate_sequence": [
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.7942187776563641,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.08854151461898731,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.944931684802493,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": 5.446502905493734,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 3.2975312258960483,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.199973357835526,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 5,
+        "local_gate_count": 6,
+        "controlled_gate_count": 0,
+        "interaction_edges": [],
+        "topology_group": "G0",
+        "preparation_family": null,
+        "angle_distribution_id": "uniform_0_2pi_v1",
+        "target_slocc_class": null,
+        "verified_slocc_class": "SEPARABLE",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "certificate_type": "DISCONNECTED_CIRCUIT",
+        "certificate_version": null,
+        "certificate_validation_status": "VALIDATED",
+        "split": "train",
+        "state_group_id": null,
+        "split_group_key": "exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e",
+        "concurrence": 7.850462293418876e-17,
+        "three_tangle": null,
+        "schmidt_singular_values": [
+          [
+            1.0000000000000002,
+            2.558886786162481e-17
+          ]
+        ],
+        "pauli_expectations": [
+          -0.7087769248111955,
+          0.03660833630846887,
+          0.7044821506382625,
+          -0.813507022531698,
+          0.5765950057423286,
+          -0.029781138670141573,
+          -0.5731011767924599,
+          4.6669142649013726e-17,
+          -7.806255641895632e-18,
+          -5.551115123125783e-17,
+          6.026132505206312e-17,
+          -0.5815550913641905,
+          0.4121928292654047,
+          -0.02128976436656259,
+          -0.40969518147887596
+        ],
+        "sampling_json": "{\"config\":{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"controlled_axes\":[\"X\",\"Y\",\"Z\"],\"controlled_gate_count\":0,\"interaction_pair\":null,\"local_axes\":[\"X\",\"Y\",\"Z\"],\"local_gate_count\":6,\"n_qubits\":2,\"topology_group\":\"G0\"},\"distributions\":null}",
+        "classification_json": "{\"certificate\":{\"global_phase\":0.0,\"origin\":\"audited sample circuit; exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.7942187776563641,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.08854151461898731,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.944931684802493,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.446502905493734,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":3.2975312258960483,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.199973357835526,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0}]},\"witness_sha256\":\"0accf06e9fa5c853e92dbee44b889f95fbdff799c7356fb6683f96bc0913f416\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":7.850462293418876e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":2.7326887210939126e-17,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":5.117773572324963e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999921495377e-09,\"zero_remaining\":2.8343204807469818e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999974411132e-09,\"zero_remaining\":1.4185265847340379e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0000000000000002,2.558886786162481e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"}",
+        "certificate_json": "{\"global_phase\":0.0,\"origin\":\"audited sample circuit; exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.7942187776563641,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.08854151461898731,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.944931684802493,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.446502905493734,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":3.2975312258960483,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.199973357835526,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0}]},\"witness_sha256\":\"0accf06e9fa5c853e92dbee44b889f95fbdff799c7356fb6683f96bc0913f416\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false}",
+        "pauli_validation_json": "{\"expectations\":[-0.7087769248111955,0.03660833630846887,0.7044821506382625,-0.813507022531698,0.5765950057423286,-0.029781138670141573,-0.5731011767924599,4.6669142649013726e-17,-7.806255641895632e-18,-5.551115123125783e-17,6.026132505206312e-17,-0.5815550913641905,0.4121928292654047,-0.02128976436656259,-0.40969518147887596],\"maximum_expectation\":0.7044821506382625,\"maximum_imaginary_residual\":7.37257477290143e-18,\"minimum_expectation\":-0.813507022531698,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000018,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.85087492607572e-12,\"squared_sum_residual\":1.7763568394002505e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"config_digest\":\"3b2776e98637cb9bf8c4f0a9528931448e1e7811ffc33948c4f4e5c22b6be3cb\",\"controlled_gate_count\":0,\"generator_engine\":\"exploratory\",\"generator_version\":\"exploratory_v1\",\"initial_pauli_labels\":[\"X+\",\"Z+\"],\"interaction_edges\":[],\"local_gate_count\":6,\"logical_circuit_depth\":5,\"master_seed\":20261107,\"n_qubits\":2,\"ordered_gate_sequence\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.7942187776563641,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":0.08854151461898731,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":4.944931684802493,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.446502905493734,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":0},{\"angle\":3.2975312258960483,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.199973357835526,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0}],\"preparation_gate_count\":1,\"rng_scheme\":\"PCG64_SeedSequence_u64_seed_index_sha256_config_v1\",\"sample_id\":\"exploratory-0f112d7c5515af008ec9daa5eb996eac1edb2744ddc6cf4964a9a7f950efa69e\",\"sample_index\":1110,\"sampling_config\":{\"angle_distribution_id\":\"uniform_0_2pi_v1\",\"controlled_axes\":[\"X\",\"Y\",\"Z\"],\"controlled_gate_count\":0,\"interaction_pair\":null,\"local_axes\":[\"X\",\"Y\",\"Z\"],\"local_gate_count\":6,\"n_qubits\":2,\"topology_group\":\"G0\"},\"schema_version\":\"circuit_sample_v1\",\"selected_interaction_pair\":null,\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":4,\"finite\":true,\"norm_squared\":1.0000000000000002,\"normalization_residual\":2.220446049250313e-16,\"status\":\"passed\"},\"topology_group\":\"G0\",\"total_local_gate_count\":7}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      },
+      {
+        "sample_id": "targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2",
+        "run_id": "pilot",
+        "generator_engine": "targeted",
+        "generator_version": "targeted_v1",
+        "configuration_hash": "d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "sample_index": 494,
+        "attempt_index": 0,
+        "master_seed": 20261107,
+        "n_qubits": 2,
+        "initial_pauli_labels": [
+          "X-",
+          "Z+"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "basis_adaptation": [
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "ordered_gate_sequence": [
+          {
+            "name": "RY",
+            "angle": -1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.5707963267948966,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.9215629641255308,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 6.161533594306162,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.436203254983967,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.4712477895415874,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 3.4128596378981064,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.8063702263776906,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.297575179657447,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 5.445343698511938,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.10092852204230171,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.21756171011068,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.210015913037193,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 6.223993648444179,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 8,
+        "local_gate_count": 13,
+        "controlled_gate_count": 0,
+        "interaction_edges": [],
+        "topology_group": null,
+        "preparation_family": "product",
+        "angle_distribution_id": null,
+        "target_slocc_class": "SEPARABLE",
+        "verified_slocc_class": "SEPARABLE",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "certificate_type": "DISCONNECTED_CIRCUIT",
+        "certificate_version": null,
+        "certificate_validation_status": "VALIDATED",
+        "split": "test",
+        "state_group_id": null,
+        "split_group_key": "targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2",
+        "concurrence": 6.206335383118183e-17,
+        "three_tangle": null,
+        "schmidt_singular_values": [
+          [
+            1.0000000000000002,
+            0.0
+          ]
+        ],
+        "pauli_expectations": [
+          -0.7248574457726596,
+          0.044408368774476153,
+          0.6874660574099106,
+          -0.8190765110432251,
+          0.5937137076871737,
+          -0.03637385175691883,
+          -0.563087299763951,
+          -0.05619853417705643,
+          0.040735925939748646,
+          -0.0024956852303197885,
+          -0.03863458472291708,
+          -0.5709250334445043,
+          0.4138392614702536,
+          -0.025353849427783664,
+          -0.3924915818187146
+        ],
+        "sampling_json": "{\"config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"}}",
+        "classification_json": "{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"343ab575e35424e793f211b410008f04d4d5b4be990a1d3f24e1d0fe4f01bebc\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":6.206335383118183e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":6.206335383118183e-17,\"norm_squared\":1.0000000000000004,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":0.0},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999937936647e-09,\"zero_remaining\":2.8359646076572825e-14},\"normalization_remaining\":9.9955591079015e-13,\"schmidt\":[{\"nonzero_excess\":-1e-08,\"zero_remaining\":1.4210854715202004e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0000000000000002,0.0]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"}",
+        "certificate_json": "{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"343ab575e35424e793f211b410008f04d4d5b4be990a1d3f24e1d0fe4f01bebc\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false}",
+        "pauli_validation_json": "{\"expectations\":[-0.7248574457726596,0.044408368774476153,0.6874660574099106,-0.8190765110432251,0.5937137076871737,-0.03637385175691883,-0.563087299763951,-0.05619853417705643,0.040735925939748646,-0.0024956852303197885,-0.03863458472291708,-0.5709250334445043,0.4138392614702536,-0.025353849427783664,-0.3924915818187146],\"maximum_expectation\":0.6874660574099106,\"maximum_imaginary_residual\":1.3877787807814457e-17,\"minimum_expectation\":-0.8190765110432251,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000018,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000004,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.85087492607572e-12,\"squared_sum_residual\":1.7763568394002505e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"acceptance_status\":\"ACCEPTED\",\"attempt_budget_exhausted\":false,\"attempt_counts\":{\"accepted\":1,\"attempted\":1,\"rejected\":0,\"rejection_reasons\":{}},\"attempt_history\":[{\"attempt_index\":0,\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"343ab575e35424e793f211b410008f04d4d5b4be990a1d3f24e1d0fe4f01bebc\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":6.206335383118183e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":6.206335383118183e-17,\"norm_squared\":1.0000000000000004,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":0.0},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999937936647e-09,\"zero_remaining\":2.8359646076572825e-14},\"normalization_remaining\":9.9955591079015e-13,\"schmidt\":[{\"nonzero_excess\":-1e-08,\"zero_remaining\":1.4210854715202004e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0000000000000002,0.0]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"initial_pauli_labels\":[\"X-\",\"Z+\"],\"ordered_gate_sequence\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference_reason\":null,\"pauli_reference_status\":\"VALIDATED\",\"reason\":null,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[0.9215629641255308,6.161533594306162,5.436203254983967,1.4712477895415874,3.4128596378981064,3.8063702263776906,5.297575179657447,5.445343698511938,0.10092852204230171,5.21756171011068,1.210015913037193,6.223993648444179],\"permutation\":[0,1],\"phases\":[]},\"status\":\"ACCEPTED\",\"stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"targeted_validation\":{\"analytical_state_residual\":0.0,\"invariant_residual\":0.0}}],\"attempt_index\":0,\"attempt_stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"343ab575e35424e793f211b410008f04d4d5b4be990a1d3f24e1d0fe4f01bebc\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":6.206335383118183e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":6.206335383118183e-17,\"norm_squared\":1.0000000000000004,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":0.0},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999937936647e-09,\"zero_remaining\":2.8359646076572825e-14},\"normalization_remaining\":9.9955591079015e-13,\"schmidt\":[{\"nonzero_excess\":-1e-08,\"zero_remaining\":1.4210854715202004e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0000000000000002,0.0]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"config_digest\":\"d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b\",\"controlled_gate_count\":0,\"family\":\"product\",\"generator_engine\":\"targeted\",\"generator_version\":\"targeted_v1\",\"initial_pauli_labels\":[\"X-\",\"Z+\"],\"initial_state_adaptation_policy\":\"explicit_inverse_to_zero_v1\",\"initial_state_influence\":\"none in ideal model conditional on core/local parameters; initialization explicitly inverted\",\"interaction_edges\":[],\"local_gate_count\":13,\"logical_circuit_depth\":8,\"master_seed\":20261107,\"n_qubits\":2,\"operation_stages\":{\"basis_adaptation\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0}],\"initial_preparation\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0}],\"local_randomization\":[{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"targeted_preparation\":[]},\"ordered_gate_sequence\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.9215629641255308,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":6.161533594306162,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":5.436203254983967,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":1.4712477895415874,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.4128596378981064,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8063702263776906,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.297575179657447,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.445343698511938,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.10092852204230171,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":5.21756171011068,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.210015913037193,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.223993648444179,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference\":{\"expectations\":[-0.7248574457726596,0.044408368774476153,0.6874660574099106,-0.8190765110432251,0.5937137076871737,-0.03637385175691883,-0.563087299763951,-0.05619853417705643,0.040735925939748646,-0.0024956852303197885,-0.03863458472291708,-0.5709250334445043,0.4138392614702536,-0.025353849427783664,-0.3924915818187146],\"maximum_expectation\":0.6874660574099106,\"maximum_imaginary_residual\":1.3877787807814457e-17,\"minimum_expectation\":-0.8190765110432251,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000018,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000004,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.85087492607572e-12,\"squared_sum_residual\":1.7763568394002505e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"},\"preparation_gate_count\":1,\"rejection_reason\":null,\"rng_scheme\":\"PCG64_SeedSequence_seed_index_sha256_config_attempt_v1\",\"sample_id\":\"targeted-b175cb84cb101fc22942b0e344e2482f18ec7cd137da9862834d69630fb0d0d2\",\"sample_index\":494,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[0.9215629641255308,6.161533594306162,5.436203254983967,1.4712477895415874,3.4128596378981064,3.8063702263776906,5.297575179657447,5.445343698511938,0.10092852204230171,5.21756171011068,1.210015913037193,6.223993648444179],\"permutation\":[0,1],\"phases\":[]},\"sampling_config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"sampling_distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"},\"schema_version\":\"circuit_sample_v1\",\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":4,\"finite\":true,\"norm_squared\":1.0000000000000004,\"normalization_residual\":4.440892098500626e-16,\"status\":\"passed\"},\"target_class\":\"SEPARABLE\",\"targeted_validation\":{\"analytical_state_residual\":0.0,\"invariant_residual\":0.0},\"total_local_gate_count\":14,\"verified_slocc_class\":\"SEPARABLE\"}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      }
+    ]
+  },
+  {
+    "ids": [
+      "targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7",
+      "targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90"
+    ],
+    "pauli_fidelity": 0.9993708814716076,
+    "statevector_overlap_squared": 0.9993708814716077,
+    "fidelity_residual": 1.1102230246251565e-16,
+    "replayed_pauli_max_errors": [
+      5.551115123125783e-17,
+      1.1102230246251565e-16
+    ],
+    "interpretation": "C_INDEPENDENT_SAMPLING_NEIGHBORS",
+    "shared_explicit_lineage": false,
+    "same_sample_identity": false,
+    "cross_split": true,
+    "independence_limit": "Distinct deterministic sample identities and no declared shared lineage; not a proof of statistical independence or exhaustive ancestry.",
+    "records": [
+      {
+        "sample_id": "targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7",
+        "run_id": "pilot",
+        "generator_engine": "targeted",
+        "generator_version": "targeted_v1",
+        "configuration_hash": "d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "sample_index": 740,
+        "attempt_index": 0,
+        "master_seed": 20261107,
+        "n_qubits": 2,
+        "initial_pauli_labels": [
+          "Z-",
+          "Y+"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RY",
+            "angle": 3.141592653589793,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "basis_adaptation": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -3.141592653589793,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "ordered_gate_sequence": [
+          {
+            "name": "RY",
+            "angle": 3.141592653589793,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": -3.141592653589793,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.5753914842967394,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 2.7078446778038066,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 1.5474821828242973,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 2.9284865296066815,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.5343172002304962,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 5.094135480687574,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.2147886719988645,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 3.489356827681514,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.9011203432337296,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.410415219387255,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 0.5914728990533586,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.8600688813153865,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 8,
+        "local_gate_count": 14,
+        "controlled_gate_count": 0,
+        "interaction_edges": [],
+        "topology_group": null,
+        "preparation_family": "product",
+        "angle_distribution_id": null,
+        "target_slocc_class": "SEPARABLE",
+        "verified_slocc_class": "SEPARABLE",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "certificate_type": "DISCONNECTED_CIRCUIT",
+        "certificate_version": null,
+        "certificate_validation_status": "VALIDATED",
+        "split": "test",
+        "state_group_id": null,
+        "split_group_key": "targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7",
+        "concurrence": 7.473417450352271e-17,
+        "three_tangle": null,
+        "schmidt_singular_values": [
+          [
+            1.0,
+            3.5817885766306134e-17
+          ]
+        ],
+        "pauli_expectations": [
+          -0.49899332308079036,
+          0.10501878306175827,
+          0.8602189946316099,
+          0.09823305740531357,
+          -0.049017639751063505,
+          0.010316316145141842,
+          0.08450194188078802,
+          -0.452401602207154,
+          0.22574537885242146,
+          -0.04751066571898489,
+          -0.3891644514203675,
+          0.8863876447430914,
+          -0.4423015163881101,
+          0.09308735177189759,
+          0.7624874886147825
+        ],
+        "sampling_json": "{\"config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"}}",
+        "classification_json": "{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"7e22b01af592dd9e4508afe682b3d51444735e97abefdb20d5dcf3e61a37b8c5\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":7.473417450352271e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":3.0984029709104387e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":7.163577153261227e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999925265825e-09,\"zero_remaining\":2.8346975255900485e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999964182115e-09,\"zero_remaining\":1.4175036829435698e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,3.5817885766306134e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"}",
+        "certificate_json": "{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"7e22b01af592dd9e4508afe682b3d51444735e97abefdb20d5dcf3e61a37b8c5\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false}",
+        "pauli_validation_json": "{\"expectations\":[-0.49899332308079036,0.10501878306175827,0.8602189946316099,0.09823305740531357,-0.049017639751063505,0.010316316145141842,0.08450194188078802,-0.452401602207154,0.22574537885242146,-0.04751066571898489,-0.3891644514203675,0.8863876447430914,-0.4423015163881101,0.09308735177189759,0.7624874886147825],\"maximum_expectation\":0.8863876447430914,\"maximum_imaginary_residual\":2.7755575615628914e-17,\"minimum_expectation\":-0.49899332308079036,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000013,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.8513190152855705e-12,\"squared_sum_residual\":1.3322676295501878e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"acceptance_status\":\"ACCEPTED\",\"attempt_budget_exhausted\":false,\"attempt_counts\":{\"accepted\":1,\"attempted\":1,\"rejected\":0,\"rejection_reasons\":{}},\"attempt_history\":[{\"attempt_index\":0,\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"7e22b01af592dd9e4508afe682b3d51444735e97abefdb20d5dcf3e61a37b8c5\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":7.473417450352271e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":3.0984029709104387e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":7.163577153261227e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999925265825e-09,\"zero_remaining\":2.8346975255900485e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999964182115e-09,\"zero_remaining\":1.4175036829435698e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,3.5817885766306134e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"initial_pauli_labels\":[\"Z-\",\"Y+\"],\"ordered_gate_sequence\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference_reason\":null,\"pauli_reference_status\":\"VALIDATED\",\"reason\":null,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[3.5753914842967394,2.7078446778038066,1.5474821828242973,2.9284865296066815,0.5343172002304962,5.094135480687574,3.2147886719988645,3.489356827681514,3.9011203432337296,3.410415219387255,0.5914728990533586,3.8600688813153865],\"permutation\":[0,1],\"phases\":[]},\"status\":\"ACCEPTED\",\"stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"targeted_validation\":{\"analytical_state_residual\":0.0,\"invariant_residual\":0.0}}],\"attempt_index\":0,\"attempt_stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"7e22b01af592dd9e4508afe682b3d51444735e97abefdb20d5dcf3e61a37b8c5\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":7.473417450352271e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":3.0984029709104387e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":7.163577153261227e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999925265825e-09,\"zero_remaining\":2.8346975255900485e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999964182115e-09,\"zero_remaining\":1.4175036829435698e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,3.5817885766306134e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"config_digest\":\"d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b\",\"controlled_gate_count\":0,\"family\":\"product\",\"generator_engine\":\"targeted\",\"generator_version\":\"targeted_v1\",\"initial_pauli_labels\":[\"Z-\",\"Y+\"],\"initial_state_adaptation_policy\":\"explicit_inverse_to_zero_v1\",\"initial_state_influence\":\"none in ideal model conditional on core/local parameters; initialization explicitly inverted\",\"interaction_edges\":[],\"local_gate_count\":14,\"logical_circuit_depth\":8,\"master_seed\":20261107,\"n_qubits\":2,\"operation_stages\":{\"basis_adaptation\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0}],\"initial_preparation\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1}],\"local_randomization\":[{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"targeted_preparation\":[]},\"ordered_gate_sequence\":[{\"angle\":3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-3.141592653589793,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.5753914842967394,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.7078446778038066,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":1.5474821828242973,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9284865296066815,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5343172002304962,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":5.094135480687574,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.2147886719988645,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.489356827681514,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9011203432337296,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":3.410415219387255,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":0.5914728990533586,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":3.8600688813153865,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference\":{\"expectations\":[-0.49899332308079036,0.10501878306175827,0.8602189946316099,0.09823305740531357,-0.049017639751063505,0.010316316145141842,0.08450194188078802,-0.452401602207154,0.22574537885242146,-0.04751066571898489,-0.3891644514203675,0.8863876447430914,-0.4423015163881101,0.09308735177189759,0.7624874886147825],\"maximum_expectation\":0.8863876447430914,\"maximum_imaginary_residual\":2.7755575615628914e-17,\"minimum_expectation\":-0.49899332308079036,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000013,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.8513190152855705e-12,\"squared_sum_residual\":1.3322676295501878e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"},\"preparation_gate_count\":2,\"rejection_reason\":null,\"rng_scheme\":\"PCG64_SeedSequence_seed_index_sha256_config_attempt_v1\",\"sample_id\":\"targeted-9ce033d4b48ab7078ef6d74f3946aa7784f1a7339c18853825deb142eaef23f7\",\"sample_index\":740,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[3.5753914842967394,2.7078446778038066,1.5474821828242973,2.9284865296066815,0.5343172002304962,5.094135480687574,3.2147886719988645,3.489356827681514,3.9011203432337296,3.410415219387255,0.5914728990533586,3.8600688813153865],\"permutation\":[0,1],\"phases\":[]},\"sampling_config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"sampling_distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"},\"schema_version\":\"circuit_sample_v1\",\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":4,\"finite\":true,\"norm_squared\":1.0000000000000002,\"normalization_residual\":2.220446049250313e-16,\"status\":\"passed\"},\"target_class\":\"SEPARABLE\",\"targeted_validation\":{\"analytical_state_residual\":0.0,\"invariant_residual\":0.0},\"total_local_gate_count\":16,\"verified_slocc_class\":\"SEPARABLE\"}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      },
+      {
+        "sample_id": "targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90",
+        "run_id": "pilot",
+        "generator_engine": "targeted",
+        "generator_version": "targeted_v1",
+        "configuration_hash": "d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b",
+        "software_version": "slocc_storage_v1",
+        "schema_version": "slocc_dataset_v1",
+        "observable_ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1",
+        "sample_index": 999,
+        "attempt_index": 0,
+        "master_seed": 20261107,
+        "n_qubits": 2,
+        "initial_pauli_labels": [
+          "Z+",
+          "Y-"
+        ],
+        "initial_preparation": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "basis_adaptation": [
+          {
+            "name": "RX",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "ordered_gate_sequence": [
+          {
+            "name": "RX",
+            "angle": 1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RX",
+            "angle": -1.5707963267948966,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.628318690576116,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 2.185113057540277,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 0.03233501800810839,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 2.9383344205312705,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 5.22449415036188,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 4.591468348029269,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.6582461498574896,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 2.5552129694923007,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 3.9787720467041057,
+            "target": 0,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 2.2341761621609324,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RY",
+            "angle": 1.17407447873398,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          },
+          {
+            "name": "RZ",
+            "angle": 6.241650754826632,
+            "target": 1,
+            "num_qubits": 2,
+            "control": null
+          }
+        ],
+        "logical_circuit_depth": 8,
+        "local_gate_count": 13,
+        "controlled_gate_count": 0,
+        "interaction_edges": [],
+        "topology_group": null,
+        "preparation_family": "product",
+        "angle_distribution_id": null,
+        "target_slocc_class": "SEPARABLE",
+        "verified_slocc_class": "SEPARABLE",
+        "classifier_version": "pure_slocc_v1",
+        "validation_status": "ACCEPTED",
+        "certificate_type": "DISCONNECTED_CIRCUIT",
+        "certificate_version": null,
+        "certificate_validation_status": "VALIDATED",
+        "split": "train",
+        "state_group_id": null,
+        "split_group_key": "targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90",
+        "concurrence": 8.326672684688674e-17,
+        "three_tangle": null,
+        "schmidt_singular_values": [
+          [
+            1.0,
+            4.370469638255634e-17
+          ]
+        ],
+        "pauli_expectations": [
+          -0.49194095284940376,
+          0.09114230740794566,
+          0.8658447774918877,
+          0.14465501631302954,
+          -0.07116172655947783,
+          0.013184191964903572,
+          0.1252487904126404,
+          -0.45641741156038024,
+          0.22453041634007193,
+          -0.04159893603077497,
+          -0.3951866321559207,
+          0.8779282844743073,
+          -0.431888876797733,
+          0.08001640958568768,
+          0.7601496201244912
+        ],
+        "sampling_json": "{\"config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"}}",
+        "classification_json": "{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"b95f856a0db6fd3e5025296de2af98bf46ed1ae9f8eae08085d68f652fb62fb3\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":8.326672684688674e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":4.142665918225939e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":8.740939276511268e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999916733273e-09,\"zero_remaining\":2.833844270355712e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999956295304e-09,\"zero_remaining\":1.4167150018819447e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,4.370469638255634e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"}",
+        "certificate_json": "{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"b95f856a0db6fd3e5025296de2af98bf46ed1ae9f8eae08085d68f652fb62fb3\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false}",
+        "pauli_validation_json": "{\"expectations\":[-0.49194095284940376,0.09114230740794566,0.8658447774918877,0.14465501631302954,-0.07116172655947783,0.013184191964903572,0.1252487904126404,-0.45641741156038024,0.22453041634007193,-0.04159893603077497,-0.3951866321559207,0.8779282844743073,-0.431888876797733,0.08001640958568768,0.7601496201244912],\"maximum_expectation\":0.8779282844743073,\"maximum_imaginary_residual\":1.6930446937703988e-17,\"minimum_expectation\":-0.49194095284940376,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000013,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.8513190152855705e-12,\"squared_sum_residual\":1.3322676295501878e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"}",
+        "source_record_json": "{\"acceptance_status\":\"ACCEPTED\",\"attempt_budget_exhausted\":false,\"attempt_counts\":{\"accepted\":1,\"attempted\":1,\"rejected\":0,\"rejection_reasons\":{}},\"attempt_history\":[{\"attempt_index\":0,\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"b95f856a0db6fd3e5025296de2af98bf46ed1ae9f8eae08085d68f652fb62fb3\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":8.326672684688674e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":4.142665918225939e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":8.740939276511268e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999916733273e-09,\"zero_remaining\":2.833844270355712e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999956295304e-09,\"zero_remaining\":1.4167150018819447e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,4.370469638255634e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"initial_pauli_labels\":[\"Z+\",\"Y-\"],\"ordered_gate_sequence\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference_reason\":null,\"pauli_reference_status\":\"VALIDATED\",\"reason\":null,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[3.628318690576116,2.185113057540277,0.03233501800810839,2.9383344205312705,5.22449415036188,4.591468348029269,3.6582461498574896,2.5552129694923007,3.9787720467041057,2.2341761621609324,1.17407447873398,6.241650754826632],\"permutation\":[1,0],\"phases\":[]},\"status\":\"ACCEPTED\",\"stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"targeted_validation\":{\"analytical_state_residual\":3.6880726988814706e-17,\"invariant_residual\":0.0}}],\"attempt_index\":0,\"attempt_stream_digest\":\"ac581abbc7a6b1dfb495bd6aeb7baa58e5ccf856d61c2e1ba13a6a233b767dfb\",\"classification\":{\"certificate\":{\"global_phase\":0.0,\"origin\":\"targeted_v1; targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90; attempt 0\",\"replay_match\":\"EXACT\",\"status\":\"VALIDATED\",\"type\":\"DISCONNECTED_CIRCUIT\",\"witness\":{\"n_qubits\":2,\"operations\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}]},\"witness_sha256\":\"b95f856a0db6fd3e5025296de2af98bf46ed1ae9f8eae08085d68f652fb62fb3\",\"zero_cuts_q0_first\":[true,true],\"zero_hyperdeterminant\":false},\"classifier_version\":\"pure_slocc_v1\",\"concurrence\":8.326672684688674e-17,\"diagnostics\":{\"concurrence_crosscheck_residual\":4.142665918225939e-18,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"schmidt_concurrence\":8.740939276511268e-17},\"n_qubits\":2,\"numerical_margins\":{\"concurrence\":{\"nonzero_excess\":-9.999999916733273e-09,\"zero_remaining\":2.833844270355712e-14},\"normalization_remaining\":9.99777955395075e-13,\"schmidt\":[{\"nonzero_excess\":-9.999999956295304e-09,\"zero_remaining\":1.4167150018819447e-14}]},\"policy\":{\"concurrence_nonzero_margin\":1e-08,\"concurrence_zero_tolerance\":2.842170943040401e-14,\"consistency_tolerance\":9.094947017729282e-13,\"normalization_tolerance\":1e-12,\"schmidt_nonzero_margin\":1e-08,\"schmidt_zero_tolerance\":1.4210854715202004e-14,\"tangle_nonzero_margin\":1e-10,\"tangle_zero_tolerance\":1.1368683772161603e-13},\"provisional_class\":null,\"rejection_reason\":null,\"schmidt_rank_decisions\":[1],\"schmidt_singular_values\":[[1.0,4.370469638255634e-17]],\"three_tangle\":null,\"validation_status\":\"ACCEPTED\",\"verified_slocc_class\":\"SEPARABLE\"},\"config_digest\":\"d5ad61e097a7b2dc7bb9830a3fb2a3cb38c07d3dde0712c6b185e260b325741b\",\"controlled_gate_count\":0,\"family\":\"product\",\"generator_engine\":\"targeted\",\"generator_version\":\"targeted_v1\",\"initial_pauli_labels\":[\"Z+\",\"Y-\"],\"initial_state_adaptation_policy\":\"explicit_inverse_to_zero_v1\",\"initial_state_influence\":\"none in ideal model conditional on core/local parameters; initialization explicitly inverted\",\"interaction_edges\":[],\"local_gate_count\":13,\"logical_circuit_depth\":8,\"master_seed\":20261107,\"n_qubits\":2,\"operation_stages\":{\"basis_adaptation\":[{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1}],\"initial_preparation\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1}],\"local_randomization\":[{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"targeted_preparation\":[]},\"ordered_gate_sequence\":[{\"angle\":1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":-1.5707963267948966,\"control\":null,\"name\":\"RX\",\"num_qubits\":2,\"target\":1},{\"angle\":3.628318690576116,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.185113057540277,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":0.03233501800810839,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.9383344205312705,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":5.22449415036188,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":4.591468348029269,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":3.6582461498574896,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.5552129694923007,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":0},{\"angle\":3.9787720467041057,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":0},{\"angle\":2.2341761621609324,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1},{\"angle\":1.17407447873398,\"control\":null,\"name\":\"RY\",\"num_qubits\":2,\"target\":1},{\"angle\":6.241650754826632,\"control\":null,\"name\":\"RZ\",\"num_qubits\":2,\"target\":1}],\"pauli_reference\":{\"expectations\":[-0.49194095284940376,0.09114230740794566,0.8658447774918877,0.14465501631302954,-0.07116172655947783,0.013184191964903572,0.1252487904126404,-0.45641741156038024,0.22453041634007193,-0.04159893603077497,-0.3951866321559207,0.8779282844743073,-0.431888876797733,0.08001640958568768,0.7601496201244912],\"maximum_expectation\":0.8779282844743073,\"maximum_imaginary_residual\":1.6930446937703988e-17,\"minimum_expectation\":-0.49194095284940376,\"n_qubits\":2,\"ordered_pauli_labels\":[\"IX\",\"IY\",\"IZ\",\"XI\",\"XX\",\"XY\",\"XZ\",\"YI\",\"YX\",\"YY\",\"YZ\",\"ZI\",\"ZX\",\"ZY\",\"ZZ\"],\"ordering_version\":\"pauli_IXYZ_lexicographic_no_identity_v1\",\"reference_version\":\"numpy_bitmask_pauli_v1\",\"rejection_reason\":null,\"squared_expectation_sum\":3.0000000000000013,\"validation_diagnostics\":{\"clipping_action\":\"NONE\",\"expected_squared_sum\":3,\"imaginary_tolerance\":2.842170943040401e-14,\"norm_squared\":1.0000000000000002,\"normalization_action\":\"NONE\",\"normalization_tolerance\":1e-12,\"range_tolerance\":1.028421709430404e-12,\"squared_sum_margin\":6.8513190152855705e-12,\"squared_sum_residual\":1.3322676295501878e-15,\"squared_sum_tolerance\":6.852651282915121e-12,\"whole_vector_check_performed\":true},\"validation_status\":\"VALIDATED\"},\"preparation_gate_count\":1,\"rejection_reason\":null,\"rng_scheme\":\"PCG64_SeedSequence_seed_index_sha256_config_attempt_v1\",\"sample_id\":\"targeted-340809a4bab313cb8605e669d34ec40e0fb0f239008b2c49abb4b5ac83ac2e90\",\"sample_index\":999,\"sampled_parameters\":{\"amplitudes\":[1.0],\"local_euler_angles\":[3.628318690576116,2.185113057540277,0.03233501800810839,2.9383344205312705,5.22449415036188,4.591468348029269,3.6582461498574896,2.5552129694923007,3.9787720467041057,2.2341761621609324,1.17407447873398,6.241650754826632],\"permutation\":[1,0],\"phases\":[]},\"sampling_config\":{\"amplitude_distribution\":\"uniform_amplitude_angles_v1\",\"boundary_margin\":0.03,\"dirichlet_alpha\":1.0,\"family\":\"product\",\"initial_pauli_policy\":\"uniform\",\"local_rotation_layers\":2,\"max_attempts\":3,\"n_qubits\":2,\"phase_distribution\":\"uniform_0_2pi_v1\",\"qubit_permutation\":null,\"strength_strata\":20,\"target_class\":\"SEPARABLE\"},\"sampling_distributions\":{\"amplitude\":\"uniform_amplitude_angles_v1\",\"initial_pauli\":\"uniform_six_v1\",\"local_euler\":\"uniform_0_2pi_each_angle_v1\",\"phase\":\"uniform_0_2pi_v1\"},\"schema_version\":\"circuit_sample_v1\",\"simulation_validation\":{\"absolute_tolerance\":1e-12,\"dimension\":4,\"finite\":true,\"norm_squared\":1.0000000000000002,\"normalization_residual\":2.220446049250313e-16,\"status\":\"passed\"},\"target_class\":\"SEPARABLE\",\"targeted_validation\":{\"analytical_state_residual\":3.6880726988814706e-17,\"invariant_residual\":0.0},\"total_local_gate_count\":14,\"verified_slocc_class\":\"SEPARABLE\"}",
+        "split_policy_json": "{\"proportions\":[0.8,0.1,0.1],\"version\":\"slocc_split_v1\"}"
+      }
+    ]
+  }
+]

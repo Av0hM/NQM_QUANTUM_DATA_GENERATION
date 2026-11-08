@@ -1,0 +1,138 @@
+{
+  "version": "slocc_cli_config_v1",
+  "generator_versions": [
+    "exploratory_v1",
+    "targeted_v1"
+  ],
+  "generation": {
+    "execution_backend": {
+      "statevector_backend": "qiskit",
+      "observables_backend": "bitmask"
+    },
+    "jobs": [
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 0,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G0"
+        },
+        "count": 4,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G0",
+        "max_requests": 4,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G1"
+        },
+        "count": 4,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G1",
+        "max_requests": 4,
+        "start_index": 1
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G2"
+        },
+        "count": 4,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G2",
+        "max_requests": 4,
+        "start_index": 2
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 12,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 16,
+          "n_qubits": 3,
+          "topology_group": "G3"
+        },
+        "count": 4,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G3",
+        "max_requests": 4,
+        "start_index": 3
+      }
+    ],
+    "master_seed": 20261107,
+    "row_group_size": 8,
+    "rows_per_batch": 8,
+    "rows_per_shard": 32,
+    "split_proportions": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "budget": {
+    "max_accepted": 4000,
+    "max_attempts": 12000,
+    "max_disk_bytes": 500000000,
+    "reserve_bytes": 100000000,
+    "max_rss_mib": 2048,
+    "max_runtime_seconds": 1800,
+    "max_shards": 200,
+    "checkpoint_seconds": 10
+  }
+}

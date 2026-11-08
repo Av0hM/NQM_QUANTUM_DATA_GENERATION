@@ -1,0 +1,344 @@
+{
+  "source_phase2_sha256": "d0f075c21ab7be409195ab0f9eb57caece1430d559b6417dac8d6f08b02c77e9",
+  "master_seed": 20261107,
+  "environment": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "qiskit": "2.6.1"
+  },
+  "specifications": {
+    "2": {
+      "n_qubits": 2,
+      "labels": [
+        "IX",
+        "IY",
+        "IZ",
+        "XI",
+        "XX",
+        "XY",
+        "XZ",
+        "YI",
+        "YX",
+        "YY",
+        "YZ",
+        "ZI",
+        "ZX",
+        "ZY",
+        "ZZ"
+      ],
+      "ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1"
+    },
+    "3": {
+      "n_qubits": 3,
+      "labels": [
+        "IIX",
+        "IIY",
+        "IIZ",
+        "IXI",
+        "IXX",
+        "IXY",
+        "IXZ",
+        "IYI",
+        "IYX",
+        "IYY",
+        "IYZ",
+        "IZI",
+        "IZX",
+        "IZY",
+        "IZZ",
+        "XII",
+        "XIX",
+        "XIY",
+        "XIZ",
+        "XXI",
+        "XXX",
+        "XXY",
+        "XXZ",
+        "XYI",
+        "XYX",
+        "XYY",
+        "XYZ",
+        "XZI",
+        "XZX",
+        "XZY",
+        "XZZ",
+        "YII",
+        "YIX",
+        "YIY",
+        "YIZ",
+        "YXI",
+        "YXX",
+        "YXY",
+        "YXZ",
+        "YYI",
+        "YYX",
+        "YYY",
+        "YYZ",
+        "YZI",
+        "YZX",
+        "YZY",
+        "YZZ",
+        "ZII",
+        "ZIX",
+        "ZIY",
+        "ZIZ",
+        "ZXI",
+        "ZXX",
+        "ZXY",
+        "ZXZ",
+        "ZYI",
+        "ZYX",
+        "ZYY",
+        "ZYZ",
+        "ZZI",
+        "ZZX",
+        "ZZY",
+        "ZZZ"
+      ],
+      "ordering_version": "pauli_IXYZ_lexicographic_no_identity_v1"
+    }
+  },
+  "measurement_notes": "perf_counter stages; end-to-end includes counters/hashing, excludes imports/report serialization. Linux ru_maxrss includes interpreter and dependencies; second pass peak is cumulative process high-water.",
+  "runs": [
+    {
+      "systems": {
+        "2": {
+          "attempted": 1000,
+          "classification_statuses": {
+            "ACCEPTED": 990,
+            "REJECTED_AMBIGUOUS": 10
+          },
+          "accepted_class_counts": {
+            "SEPARABLE": 334,
+            "ENTANGLED": 656
+          },
+          "classification_rejections": {
+            "CONCURRENCE_UNRESOLVED": 10
+          },
+          "validated_reference_vectors": 990,
+          "reference_failures": {},
+          "reference_values": 14850,
+          "numerical_residuals": {
+            "squared_sum_residual": {
+              "maximum": 7.993605777301127e-15,
+              "mean": 1.4062824978585316e-15
+            },
+            "imaginary_residual": {
+              "maximum": 0.0,
+              "mean": 0.0
+            }
+          },
+          "generation_seconds": 1.2766983312030789,
+          "classification_seconds": 1.0172174201870803,
+          "pauli_reference_seconds": 0.2626111099671107,
+          "end_to_end_seconds": 2.569951065001078,
+          "reference_vectors_per_second": 3769.8328913959017,
+          "mean_seconds_per_reference_vector": 0.00026526374744152595,
+          "sample_identity_sequence_sha256": "7e52d295279e00e27792a2a62ff3c3545f28b81fba05969b048118de1945d47b",
+          "classification_and_reference_sha256": "077d84975753f3cb63e28a0a2cc5cd9690ad914de0deb89d12f05b44e528e2a2"
+        },
+        "3": {
+          "attempted": 1000,
+          "classification_statuses": {
+            "ACCEPTED": 947,
+            "REJECTED_AMBIGUOUS": 53
+          },
+          "accepted_class_counts": {
+            "FULLY_SEPARABLE": 250,
+            "BISEPARABLE_Q2": 74,
+            "GHZ": 466,
+            "BISEPARABLE_Q1": 82,
+            "BISEPARABLE_Q0": 75
+          },
+          "classification_rejections": {
+            "SCHMIDT_RANK_UNRESOLVED": 53
+          },
+          "validated_reference_vectors": 947,
+          "reference_failures": {},
+          "reference_values": 59661,
+          "numerical_residuals": {
+            "squared_sum_residual": {
+              "maximum": 1.4210854715202004e-14,
+              "mean": 3.0546960010172204e-15
+            },
+            "imaginary_residual": {
+              "maximum": 0.0,
+              "mean": 0.0
+            }
+          },
+          "generation_seconds": 1.3019005158275831,
+          "classification_seconds": 1.0666875686729327,
+          "pauli_reference_seconds": 0.8557801316201221,
+          "end_to_end_seconds": 3.2389579600130673,
+          "reference_vectors_per_second": 1106.5926457151847,
+          "mean_seconds_per_reference_vector": 0.0009036749013940044,
+          "sample_identity_sequence_sha256": "fba289ab4e858bafbe36fd7a5754afb72785561e614ebca5b7e9c3ee0c4848b1",
+          "classification_and_reference_sha256": "b80ccf547d11f0ab1811f5d06fbcdb92e19c249171815739057b707764f3d7b2"
+        }
+      },
+      "baseline_peak_process_rss_mib": 91.20703125,
+      "end_to_end_seconds": 5.8091394460061565,
+      "peak_process_rss_mib": 93.98828125
+    },
+    {
+      "systems": {
+        "2": {
+          "attempted": 1000,
+          "classification_statuses": {
+            "ACCEPTED": 990,
+            "REJECTED_AMBIGUOUS": 10
+          },
+          "accepted_class_counts": {
+            "SEPARABLE": 334,
+            "ENTANGLED": 656
+          },
+          "classification_rejections": {
+            "CONCURRENCE_UNRESOLVED": 10
+          },
+          "validated_reference_vectors": 990,
+          "reference_failures": {},
+          "reference_values": 14850,
+          "numerical_residuals": {
+            "squared_sum_residual": {
+              "maximum": 7.993605777301127e-15,
+              "mean": 1.4062824978585316e-15
+            },
+            "imaginary_residual": {
+              "maximum": 0.0,
+              "mean": 0.0
+            }
+          },
+          "generation_seconds": 1.2816554141172674,
+          "classification_seconds": 1.0364015099185053,
+          "pauli_reference_seconds": 0.2612516891094856,
+          "end_to_end_seconds": 2.592772570991656,
+          "reference_vectors_per_second": 3789.4491835614886,
+          "mean_seconds_per_reference_vector": 0.00026389059506008646,
+          "sample_identity_sequence_sha256": "7e52d295279e00e27792a2a62ff3c3545f28b81fba05969b048118de1945d47b",
+          "classification_and_reference_sha256": "077d84975753f3cb63e28a0a2cc5cd9690ad914de0deb89d12f05b44e528e2a2"
+        },
+        "3": {
+          "attempted": 1000,
+          "classification_statuses": {
+            "ACCEPTED": 947,
+            "REJECTED_AMBIGUOUS": 53
+          },
+          "accepted_class_counts": {
+            "FULLY_SEPARABLE": 250,
+            "BISEPARABLE_Q2": 74,
+            "GHZ": 466,
+            "BISEPARABLE_Q1": 82,
+            "BISEPARABLE_Q0": 75
+          },
+          "classification_rejections": {
+            "SCHMIDT_RANK_UNRESOLVED": 53
+          },
+          "validated_reference_vectors": 947,
+          "reference_failures": {},
+          "reference_values": 59661,
+          "numerical_residuals": {
+            "squared_sum_residual": {
+              "maximum": 1.4210854715202004e-14,
+              "mean": 3.0546960010172204e-15
+            },
+            "imaginary_residual": {
+              "maximum": 0.0,
+              "mean": 0.0
+            }
+          },
+          "generation_seconds": 1.3007149427430704,
+          "classification_seconds": 1.054549854627112,
+          "pauli_reference_seconds": 0.8424016615608707,
+          "end_to_end_seconds": 3.211920375993941,
+          "reference_vectors_per_second": 1124.1668235142379,
+          "mean_seconds_per_reference_vector": 0.0008895476890822289,
+          "sample_identity_sequence_sha256": "fba289ab4e858bafbe36fd7a5754afb72785561e614ebca5b7e9c3ee0c4848b1",
+          "classification_and_reference_sha256": "b80ccf547d11f0ab1811f5d06fbcdb92e19c249171815739057b707764f3d7b2"
+        }
+      },
+      "baseline_peak_process_rss_mib": 93.98828125,
+      "end_to_end_seconds": 5.804827819985803,
+      "peak_process_rss_mib": 93.98828125
+    }
+  ],
+  "exact_reference_reproducibility": true,
+  "phase3_regression_matches": true,
+  "reference_profile": {
+    "vectors": 80,
+    "profiling_excluded_from_pilot_timings": true,
+    "top_cumulative_functions": [
+      {
+        "function": "observables.py:93:compute_pauli_expectations",
+        "calls": 80,
+        "self_seconds": 0.002882958,
+        "cumulative_seconds": 0.06686615500000001
+      },
+      {
+        "function": "statevector.py:565:expectation_value",
+        "calls": 3120,
+        "self_seconds": 0.0016969880000000002,
+        "cumulative_seconds": 0.061296093
+      },
+      {
+        "function": "statevector.py:534:_expectation_value_pauli",
+        "calls": 3120,
+        "self_seconds": 0.025321346,
+        "cumulative_seconds": 0.059237513000000006
+      },
+      {
+        "function": "base_pauli.py:385:_count_y",
+        "calls": 5840,
+        "self_seconds": 0.001708543,
+        "cumulative_seconds": 0.016854752
+      },
+      {
+        "function": "base_pauli.py:798:_count_y",
+        "calls": 5840,
+        "self_seconds": 0.004165187,
+        "cumulative_seconds": 0.015146209
+      },
+      {
+        "function": "pauli.py:280:phase",
+        "calls": 3120,
+        "self_seconds": 0.005437534,
+        "cumulative_seconds": 0.014661149
+      },
+      {
+        "function": "~:0:<method 'sum' of 'numpy.ndarray' objects>",
+        "calls": 5840,
+        "self_seconds": 0.0024032510000000003,
+        "cumulative_seconds": 0.010981022
+      },
+      {
+        "function": "_methods.py:47:_sum",
+        "calls": 5840,
+        "self_seconds": 0.0013250900000000001,
+        "cumulative_seconds": 0.008577771000000001
+      },
+      {
+        "function": "~:0:<method 'reduce' of 'numpy.ufunc' objects>",
+        "calls": 6320,
+        "self_seconds": 0.007581865,
+        "cumulative_seconds": 0.007581865
+      },
+      {
+        "function": "~:0:<built-in method builtins.len>",
+        "calls": 3120,
+        "self_seconds": 0.0009027670000000001,
+        "cumulative_seconds": 0.002866158
+      },
+      {
+        "function": "~:0:<expval_pauli_with_x>",
+        "calls": 2720,
+        "self_seconds": 0.0021289530000000003,
+        "cumulative_seconds": 0.0021289530000000003
+      },
+      {
+        "function": "pauli.py:313:__len__",
+        "calls": 3120,
+        "self_seconds": 0.00074334,
+        "cumulative_seconds": 0.001963391
+      }
+    ]
+  }
+}

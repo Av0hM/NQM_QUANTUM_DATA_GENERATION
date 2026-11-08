@@ -1,0 +1,62 @@
+{
+  "version": "slocc_software_release_decision_v1",
+  "package_version": "1.0.0rc1",
+  "target_final_version": "1.0.0",
+  "assessment": "WARN",
+  "final_release_approved": false,
+  "production_authorized": false,
+  "public_publication_authorized": false,
+  "items": [
+    {
+      "id": "cross_split_neighbors",
+      "status": "Resolved",
+      "finding": "Both pairs are distinct nearby states by logged circuit replay; no demonstrated identity leakage. Original records retained."
+    },
+    {
+      "id": "near_neighbor_retention_policy",
+      "status": "Approval pending",
+      "finding": "Professor approval of disclosed retention/evaluation treatment has not been supplied."
+    },
+    {
+      "id": "approximate_duplicates",
+      "status": "Approval pending",
+      "finding": "Bounded candidate search has measured fixture misses; no exhaustive duplicate-freedom claim."
+    },
+    {
+      "id": "restricted_families",
+      "status": "Approval pending",
+      "finding": "GHZ/W family coverage and non-Haar sampling limitations remain disclosed; broader scientific acceptance not inferred."
+    },
+    {
+      "id": "metadata_feature_separation",
+      "status": "Resolved",
+      "finding": "Observed-values/mask-only feature API and regression tests exclude hidden targets, provenance and labels. Malicious caller access is outside the API boundary."
+    },
+    {
+      "id": "evaluation_protocols",
+      "status": "Approval pending",
+      "finding": "Held-out state, family and engine transfer overlays remain proposals; no committed split changed."
+    },
+    {
+      "id": "million_scale_operations",
+      "status": "Approval pending",
+      "finding": "Million-row audit/recovery and scratch costs are not calibrated; no production authorization."
+    },
+    {
+      "id": "license",
+      "status": "Approval pending",
+      "finding": "No licensing decision was provided. No license grant or public redistribution approval is asserted."
+    },
+    {
+      "id": "platform_matrix",
+      "status": "Approval pending",
+      "finding": "Only the recorded Linux/Python 3.14 environment is tested. Other declared Python versions require validation before broader support claims."
+    },
+    {
+      "id": "technical_gates",
+      "status": "Resolved",
+      "finding": "Mandatory executed technical checks passed; see release_validation.json. Unexecuted platform/dependency-resolution/Jupyter checks remain explicitly limited."
+    }
+  ],
+  "promotion_rule": "1.0.0 requires all mandatory technical gates, explicit scientific-policy approval and a recorded licensing decision; absence of approval cannot become PASS."
+}

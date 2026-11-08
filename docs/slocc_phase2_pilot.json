@@ -1,0 +1,298 @@
+{
+  "master_seed": 20261107,
+  "requested_per_system": 1000,
+  "environment": {
+    "python": "3.14.8",
+    "numpy": "2.5.4",
+    "qiskit": "2.6.1"
+  },
+  "memory_method": "Linux ru_maxrss process high-water RSS; includes interpreter/imports",
+  "baseline_peak_rss_mib": 91.41015625,
+  "timing_scope": "Generation and statistics after imports; no warmup subtraction",
+  "systems": {
+    "2": {
+      "attempted": 1000,
+      "generated": 1000,
+      "failure_count": 0,
+      "rejection_count": 0,
+      "failure_reasons": {},
+      "configs": {
+        "G0": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 0,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 2,
+          "topology_group": "G0"
+        },
+        "G1": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 2,
+          "topology_group": "G1"
+        },
+        "G3": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 12,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 16,
+          "n_qubits": 2,
+          "topology_group": "G3"
+        }
+      },
+      "gate_distribution_excluding_preparation": {
+        "CRX": 1748,
+        "CRY": 1828,
+        "CRZ": 1752,
+        "RX": 3140,
+        "RY": 3110,
+        "RZ": 3080
+      },
+      "logical_depth_histogram_including_preparation": {
+        "3": 3,
+        "4": 108,
+        "5": 160,
+        "6": 54,
+        "7": 9,
+        "8": 18,
+        "9": 126,
+        "10": 151,
+        "11": 38,
+        "22": 4,
+        "23": 14,
+        "24": 62,
+        "25": 101,
+        "26": 101,
+        "27": 38,
+        "28": 11,
+        "29": 2
+      },
+      "depth_min": 3,
+      "depth_max": 29,
+      "depth_mean": 13.275,
+      "initial_pauli_frequencies": {
+        "X+": 332,
+        "X-": 320,
+        "Y+": 337,
+        "Y-": 319,
+        "Z+": 335,
+        "Z-": 357
+      },
+      "initial_pauli_frequencies_by_qubit": [
+        {
+          "X+": 160,
+          "X-": 171,
+          "Y+": 174,
+          "Y-": 151,
+          "Z+": 162,
+          "Z-": 182
+        },
+        {
+          "X+": 172,
+          "X-": 149,
+          "Y+": 163,
+          "Y-": 168,
+          "Z+": 173,
+          "Z-": 175
+        }
+      ],
+      "distinct_initial_products": 36,
+      "topology_coverage": {
+        "G0": 334,
+        "G1": 333,
+        "G3": 333
+      },
+      "max_normalization_residual": 1.3322676295501878e-15,
+      "wall_seconds": 1.2646807499986608
+    },
+    "3": {
+      "attempted": 1000,
+      "generated": 1000,
+      "failure_count": 0,
+      "rejection_count": 0,
+      "failure_reasons": {},
+      "configs": {
+        "G0": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 0,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G0"
+        },
+        "G1": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G1"
+        },
+        "G2": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G2"
+        },
+        "G3": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 12,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 16,
+          "n_qubits": 3,
+          "topology_group": "G3"
+        }
+      },
+      "gate_distribution_excluding_preparation": {
+        "CRX": 1685,
+        "CRY": 1665,
+        "CRZ": 1650,
+        "RX": 2818,
+        "RY": 2909,
+        "RZ": 2773
+      },
+      "logical_depth_histogram_including_preparation": {
+        "3": 59,
+        "4": 117,
+        "5": 62,
+        "6": 28,
+        "7": 119,
+        "8": 188,
+        "9": 135,
+        "10": 35,
+        "11": 7,
+        "17": 5,
+        "18": 18,
+        "19": 32,
+        "20": 72,
+        "21": 68,
+        "22": 33,
+        "23": 17,
+        "24": 3,
+        "25": 2
+      },
+      "depth_min": 3,
+      "depth_max": 25,
+      "depth_mean": 10.226,
+      "initial_pauli_frequencies": {
+        "X+": 506,
+        "X-": 481,
+        "Y+": 521,
+        "Y-": 487,
+        "Z+": 501,
+        "Z-": 504
+      },
+      "initial_pauli_frequencies_by_qubit": [
+        {
+          "X+": 158,
+          "X-": 185,
+          "Y+": 170,
+          "Y-": 153,
+          "Z+": 173,
+          "Z-": 161
+        },
+        {
+          "X+": 176,
+          "X-": 143,
+          "Y+": 166,
+          "Y-": 177,
+          "Z+": 164,
+          "Z-": 174
+        },
+        {
+          "X+": 172,
+          "X-": 153,
+          "Y+": 185,
+          "Y-": 157,
+          "Z+": 164,
+          "Z-": 169
+        }
+      ],
+      "distinct_initial_products": 215,
+      "topology_coverage": {
+        "G0": 250,
+        "G1": 250,
+        "G2": 250,
+        "G3": 250
+      },
+      "max_normalization_residual": 8.881784197001252e-16,
+      "wall_seconds": 1.2899718120170292
+    }
+  },
+  "wall_seconds": 2.5547843480017036,
+  "peak_rss_mib": 95.48828125
+}
