@@ -11,7 +11,10 @@ data/slocc_generation/
 docs/professor
 # Local generated runs (never commit production data)
 datasets/
-
+results*
+XPOOKYNET_*
 # Documentation quickstart outputs (when run from the checkout)
 /runs/
 /checkpoint-runs/
+debugging/
+releases

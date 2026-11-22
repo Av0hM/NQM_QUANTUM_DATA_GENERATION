@@ -247,3 +247,73 @@ def test_genuine_rank_two_near_w_nonzero_tangle_not_w():
     assert result.certificate['zero_hyperdeterminant'] is False
     assert result.rejection_reason == 'THREE_TANGLE_UNRESOLVED'
     assert result.verified_slocc_class is None
+
+
+def _local_unitary_2q():
+    from xpookynet_slocc.gates import Gate
+    return [Gate('RX',0.37,0,2),Gate('RY',-0.91,1,2),Gate('RZ',1.13,0,2),
+            Gate('RX',0.21,1,2)]
+
+
+def test_local_unitary_preserves_class_2q():
+    from qiskit import QuantumCircuit
+    from xpookynet_slocc.gates import circuit_from_gates
+    cases = [('SEPARABLE', np.array([1,0,0,0],complex)),
+             ('SEPARABLE', np.ones(4,complex)/2),
+             ('ENTANGLED', np.array([1,0,0,1],complex)/np.sqrt(2)),
+             ('ENTANGLED', np.array([0,1,1j,0],complex)/np.sqrt(2))]
+    for label, base in cases:
+        ops = _local_unitary_2q()
+        lu = Statevector(base).evolve(circuit_from_gates(2, ops)).data
+        base_r = classify_pure_state(base, certificate=ReferenceCertificate(tuple(base), origin='base'))
+        lu_r = classify_pure_state(lu, certificate=ReferenceCertificate(tuple(base), local_operations=tuple(ops), origin='lu'))
+        assert base_r.validation_status == 'ACCEPTED', base_r
+        assert lu_r.validation_status == 'ACCEPTED', lu_r
+        assert lu_r.verified_slocc_class == base_r.verified_slocc_class == label
+        assert lu_r.concurrence == pytest.approx(base_r.concurrence, abs=1e-10)
+
+
+def test_local_unitary_preserves_class_3q():
+    from xpookynet_slocc.gates import Gate, circuit_from_gates
+    ops = [Gate('RY',0.4,0,3),Gate('RX',-0.7,1,3),Gate('RZ',0.9,2,3),
+           Gate('RY',0.2,1,3),Gate('RZ',-0.3,0,3)]
+    cases = [('FULLY_SEPARABLE', np.ones(8,complex)/np.sqrt(8)),
+             ('GHZ', np.array([1,0,0,0,0,0,0,1],complex)/np.sqrt(2)),
+             ('W', np.array([0,1,1,0,1,0,0,0],complex)/np.sqrt(3)),
+             ('BISEPARABLE_Q0', np.array([1,0,0,0,0,0,1j,0],complex)/np.sqrt(2))]
+    for label, base in cases:
+        lu = Statevector(base).evolve(circuit_from_gates(3, ops)).data
+        base_r = classify_pure_state(base, certificate=ReferenceCertificate(tuple(base), origin='base'))
+        lu_r = classify_pure_state(lu, certificate=ReferenceCertificate(tuple(base), local_operations=tuple(ops), origin='lu'))
+        assert base_r.validation_status == 'ACCEPTED', base_r
+        assert lu_r.validation_status == 'ACCEPTED', lu_r
+        assert lu_r.verified_slocc_class == base_r.verified_slocc_class == label
+
+
+def test_global_phase_does_not_change_classification():
+    cases = [np.array([1,0,0,1],complex)/np.sqrt(2),
+             np.array([0,1,1,0,1,0,0,0],complex)/np.sqrt(3),
+             np.array([1,0,0,0,0,0,0,1],complex)/np.sqrt(2)]
+    for base in cases:
+        base_r = classify_pure_state(base, certificate=ReferenceCertificate(tuple(base), origin='base'))
+        assert base_r.validation_status == 'ACCEPTED', base_r
+        for phase in (0.37, -2.2, np.pi):
+            phased = classify_pure_state(base*np.exp(1j*phase),
+                                           certificate=ReferenceCertificate(tuple(base*np.exp(1j*phase)), origin='phased'))
+            assert phased.validation_status == 'ACCEPTED', phased
+            assert phased.verified_slocc_class == base_r.verified_slocc_class
+            if base_r.concurrence is not None:
+                assert phased.concurrence == pytest.approx(base_r.concurrence, abs=1e-12)
+            if base_r.three_tangle is not None:
+                assert phased.three_tangle == pytest.approx(base_r.three_tangle, abs=1e-12)
+
+
+def test_ambiguous_boundary_states_rejected_conservatively():
+    a = np.array([1,1e-8,0,0],complex); a/=np.linalg.norm(a)
+    result = classify_pure_state(a)
+    assert result.validation_status == 'REJECTED_AMBIGUOUS'
+    assert result.verified_slocc_class is None
+    b = np.array([np.cos(1e-9),np.sin(1e-9),0,0],complex)
+    result_b = classify_pure_state(b)
+    assert result_b.validation_status == 'REJECTED_AMBIGUOUS'
+    assert result_b.verified_slocc_class is None

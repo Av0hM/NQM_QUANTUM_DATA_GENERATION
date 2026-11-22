@@ -1,0 +1,414 @@
+{
+  "version": "slocc_cli_config_v1",
+  "generator_versions": [
+    "exploratory_v1",
+    "targeted_v1"
+  ],
+  "generation": {
+    "execution_backend": {
+      "statevector_backend": "qiskit",
+      "observables_backend": "bitmask"
+    },
+    "jobs": [
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 0,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 2,
+          "topology_group": "G0"
+        },
+        "count": 668,
+        "engine": "exploratory",
+        "index_step": 3,
+        "job_id": "e2_G0",
+        "max_requests": 668,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 2,
+          "topology_group": "G1"
+        },
+        "count": 666,
+        "engine": "exploratory",
+        "index_step": 3,
+        "job_id": "e2_G1",
+        "max_requests": 666,
+        "start_index": 1
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 12,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 16,
+          "n_qubits": 2,
+          "topology_group": "G3"
+        },
+        "count": 666,
+        "engine": "exploratory",
+        "index_step": 3,
+        "job_id": "e2_G3",
+        "max_requests": 666,
+        "start_index": 2
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 0,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G0"
+        },
+        "count": 500,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G0",
+        "max_requests": 500,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G1"
+        },
+        "count": 500,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G1",
+        "max_requests": 500,
+        "start_index": 1
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 4,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 6,
+          "n_qubits": 3,
+          "topology_group": "G2"
+        },
+        "count": 500,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G2",
+        "max_requests": 500,
+        "start_index": 2
+      },
+      {
+        "config": {
+          "angle_distribution_id": "uniform_0_2pi_v1",
+          "controlled_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "controlled_gate_count": 12,
+          "interaction_pair": null,
+          "local_axes": [
+            "X",
+            "Y",
+            "Z"
+          ],
+          "local_gate_count": 16,
+          "n_qubits": 3,
+          "topology_group": "G3"
+        },
+        "count": 500,
+        "engine": "exploratory",
+        "index_step": 4,
+        "job_id": "e3_G3",
+        "max_requests": 500,
+        "start_index": 3
+      },
+      {
+        "config": {
+          "amplitude_distribution": "uniform_amplitude_angles_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "product",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 2,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "SEPARABLE"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t2_SEPARABLE_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "stratified_strength_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "schmidt_pair",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 2,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "ENTANGLED"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t2_ENTANGLED_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "uniform_amplitude_angles_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "product",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "FULLY_SEPARABLE"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_FULLY_SEPARABLE_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "stratified_strength_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "schmidt_pair",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "BISEPARABLE_Q0"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_BISEPARABLE_Q0_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "stratified_strength_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "schmidt_pair",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "BISEPARABLE_Q1"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_BISEPARABLE_Q1_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "stratified_strength_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "schmidt_pair",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "BISEPARABLE_Q2"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_BISEPARABLE_Q2_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "margin_dirichlet_squared_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "single_excitation_w",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "W"
+        },
+        "count": 500,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_W_single_excitation_w",
+        "max_requests": 1500,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "margin_dirichlet_squared_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "vacuum_w",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "W"
+        },
+        "count": 500,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_W_vacuum_w",
+        "max_requests": 1500,
+        "start_index": 0
+      },
+      {
+        "config": {
+          "amplitude_distribution": "stratified_strength_v1",
+          "boundary_margin": 0.03,
+          "dirichlet_alpha": 1.0,
+          "family": "generalized_ghz",
+          "initial_pauli_policy": "uniform",
+          "local_rotation_layers": 2,
+          "max_attempts": 3,
+          "n_qubits": 3,
+          "phase_distribution": "uniform_0_2pi_v1",
+          "qubit_permutation": null,
+          "strength_strata": 20,
+          "target_class": "GHZ"
+        },
+        "count": 1000,
+        "engine": "targeted",
+        "index_step": 1,
+        "job_id": "t3_GHZ_auto",
+        "max_requests": 3000,
+        "start_index": 0
+      }
+    ],
+    "master_seed": 20261107,
+    "row_group_size": 64,
+    "rows_per_batch": 64,
+    "rows_per_shard": 500,
+    "split_proportions": [
+      0.8,
+      0.1,
+      0.1
+    ]
+  },
+  "budget": {
+    "checkpoint_seconds": 60,
+    "max_accepted": 13000,
+    "max_attempts": 80000,
+    "max_disk_bytes": 2000000000,
+    "max_rss_mib": 2048,
+    "max_runtime_seconds": 3600,
+    "max_shards": 1000,
+    "reserve_bytes": 1000000000
+  }
+}

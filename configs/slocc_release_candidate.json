@@ -549,7 +549,7 @@
     "python": "3.14.8",
     "qiskit": "2.6.1",
     "software_version": "slocc_storage_v1",
-    "source_sha256": "09802874d7786ca62a5dc7e45bb74d6661df1088a84a1051c7af9f8b56f0a85a"
+    "source_sha256": "e24c75cc8ccc3b8bc25f49627381ebb9559b40e46ce71fa1f01f66a1099d3d83"
   },
   "quality": {
     "block_width": 0.25,
@@ -588,5 +588,6 @@
     "W": 1000
   },
   "version": "slocc_release_v1",
-  "release_revision": 2
+  "release_revision": 3,
+  "release_note": "Release specification for the existing immutable run results_21-11-2026/slocc_candidate_2026-11-21 (11,871 accepted rows). Provenance is recorded exactly as the run's manifest recorded it (pre-Git environment format, source_sha256 e24c75cc...). No historical Git metadata is fabricated; Git-aware provenance is captured only by new runs via dataset_pipeline.environment()."
 }

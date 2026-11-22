@@ -11,6 +11,7 @@ import platform
 import os
 import re
 import sqlite3
+import subprocess
 import time
 from .dataset_schema import adapt_sample, dataset_schema, deterministic_split, SOFTWARE_VERSION, SCHEMA_VERSION
 from .parquet_writer import StreamingParquetWriter, StorageIntegrityError, exclusive_lock, atomic_json, read_json, read_commit, ensure_directory, fsync_directory
@@ -54,17 +55,105 @@ def validate_run_config(config: dict) -> dict:
     return config
 
 
+_SOURCE_ROOT = Path(__file__).resolve().parent
+
+
 def source_digest() -> str:
-    digest=sha256()
-    for path in sorted(Path(__file__).parent.glob('*.py')):
+    """Deterministic fingerprint of the package's own Python sources.
+
+    Hashes the sorted direct ``*.py`` files of ``xpookynet_slocc`` only:
+    the files whose change invalidates a recorded generation snapshot.
+    Subdirectories (examples/), configuration, tests, documentation, generated
+    output directories, virtual environments and caches are deliberately
+    excluded so the fingerprint describes source identity, not the runtime
+    workspace. Stable across machines when these files are identical.
+    """
+    digest = sha256()
+    for path in sorted(_SOURCE_ROOT.glob('*.py')):
         digest.update(path.name.encode()); digest.update(path.read_bytes())
     return digest.hexdigest()
 
 
+def _git_run(args: list[str], cwd: Path) -> subprocess.CompletedProcess | None:
+    """Run a git command; None when git is unavailable or not a repository."""
+    try:
+        return subprocess.run(['git'] + args, cwd=str(cwd), capture_output=True,
+                              text=True)
+    except (OSError, FileNotFoundError):
+        return None
+
+
+def _git_repo_root() -> Path | None:
+    """Return the repository root if the source tree lives inside Git."""
+    result = _git_run(['rev-parse', '--show-toplevel'], _SOURCE_ROOT)
+    if result is None or result.returncode != 0:
+        return None
+    return Path(result.stdout.strip())
+
+
+def git_provenance() -> dict:
+    """Git revision and working-tree state, never silently fabricated.
+
+    Returns ``code_revision`` (HEAD commit hash or None when unavailable),
+    ``code_revision_note`` describing the detection outcome, ``git_dirty``
+    (working tree modified), ``git_tracked_modified`` (tracked paths with
+    unstaged/staged changes) and ``git_untracked`` (untracked paths).
+
+    An unavailable Git revision is recorded as None with an explicit note; it
+    is never treated as a matching revision.
+    """
+    result = {'code_revision': None,
+              'code_revision_note': 'no Git repository detected at the source tree',
+              'git_dirty': False,
+              'git_tracked_modified': [],
+              'git_untracked': []}
+    root = _git_repo_root()
+    if root is None:
+        return result
+    head = _git_run(['rev-parse', 'HEAD'], root)
+    if head is None or head.returncode != 0 or not head.stdout.strip():
+        result['code_revision_note'] = 'Git repository detected but HEAD revision unavailable'
+        return result
+    result['code_revision'] = head.stdout.strip()
+    status = _git_run(['status', '--porcelain', '--untracked-files=all'], root)
+    if status is None or status.returncode != 0:
+        result['code_revision_note'] = f'HEAD {result["code_revision"]}; working-tree state unreadable'
+        return result
+    tracked_modified: list[str] = []
+    untracked: list[str] = []
+    for line in status.stdout.splitlines():
+        if not line:
+            continue
+        xy, path = line[:2], line[3:]
+        if xy == '??':
+            untracked.append(path)
+        elif xy.strip():
+            tracked_modified.append(path)
+    dirty = bool(tracked_modified or untracked)
+    result['git_dirty'] = dirty
+    result['git_tracked_modified'] = tracked_modified
+    result['git_untracked'] = untracked
+    if dirty:
+        result['code_revision_note'] = (f'HEAD {result["code_revision"]}; '
+                                        'working tree dirty (tracked modifications '
+                                        f'{len(tracked_modified)}, untracked {len(untracked)})')
+    else:
+        result['code_revision_note'] = f'HEAD {result["code_revision"]}; working tree clean'
+    return result
+
+
 def environment() -> dict:
-    return {'python':platform.python_version(),**{name:version(name) for name in ('numpy','qiskit','pyarrow')},
-            'software_version':SOFTWARE_VERSION,'source_sha256':source_digest(),'code_revision':None,
-            'code_revision_note':'Active research workspace is not a Git checkout'}
+    """Runtime environment fingerprint.
+
+    Distinguishes source identity (``source_sha256``), Git revision and
+    working-tree state, dependency versions and the storage software version.
+    """
+    git = git_provenance()
+    return {'python': platform.python_version(),
+            **{name: version(name) for name in ('numpy', 'qiskit', 'pyarrow')},
+            'software_version': SOFTWARE_VERSION,
+            'source_sha256': source_digest(),
+            **git}
 
 
 def publish_manifest(path: Path, manifest: dict) -> None:

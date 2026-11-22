@@ -225,3 +225,23 @@ def test_rejected_diagnostics_and_reference_failure():
     assert not failed.clean_dataset_eligible
     assert failed.processing_status == 'REFERENCE_REJECTED'
     assert failed.pauli_reference.rejection_reason == 'INVALID_NORM'
+
+
+@pytest.mark.parametrize('n', [2, 3])
+@pytest.mark.parametrize('seed', range(8))
+def test_qiskit_bitmask_backend_consistency(n, seed):
+    from xpookynet_slocc.fast_observables import compute_fast_pauli_expectations
+    rng = np.random.default_rng(seed)
+    a = rng.normal(size=2**n) + 1j*rng.normal(size=2**n)
+    a /= np.linalg.norm(a)
+    qiskit = compute_pauli_expectations(a)
+    bitmask = compute_fast_pauli_expectations(a)
+    assert qiskit.validation_status == bitmask.validation_status == 'VALIDATED'
+    assert qiskit.ordered_pauli_labels == bitmask.ordered_pauli_labels
+    np.testing.assert_allclose(qiskit.expectations, bitmask.expectations, atol=1e-12, rtol=0)
+    assert qiskit.maximum_imaginary_residual == pytest.approx(bitmask.maximum_imaginary_residual, abs=1e-12)
+    assert qiskit.squared_expectation_sum == pytest.approx(bitmask.squared_expectation_sum, abs=1e-12)
+    # Phase invariance holds on both backends.
+    phased_q = compute_pauli_expectations(a*np.exp(1j*1.43))
+    phased_b = compute_fast_pauli_expectations(a*np.exp(1j*1.43))
+    np.testing.assert_allclose(phased_q.expectations, phased_b.expectations, atol=1e-12, rtol=0)

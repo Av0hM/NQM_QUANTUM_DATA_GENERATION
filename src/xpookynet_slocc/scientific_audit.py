@@ -22,6 +22,51 @@ def quality_gates(failures: list[str], warnings: list[str]) -> dict:
     return {'status':'FAIL' if failures else 'WARN' if warnings else 'PASS',
             'failures':sorted(set(failures)),'warnings':sorted(set(warnings))}
 
+# Provenance fields compared field-by-field. ``source_sha256`` is source
+# identity; ``code_revision``/``git_*`` describe Git revision and working-tree
+# state; ``python``/``numpy``/``qiskit``/``pyarrow`` are dependencies;
+# ``software_version`` is the storage format. A spec/manifest pair recorded
+# under the legacy pre-Git format simply lacks the ``git_*`` keys on both
+# sides and is compared on the fields it actually records.
+_PROVENANCE_FIELD_CODES = {
+    'source_sha256': 'RELEASE_SOURCE_MISMATCH',
+    'python': 'RELEASE_DEPENDENCY_MISMATCH', 'numpy': 'RELEASE_DEPENDENCY_MISMATCH',
+    'qiskit': 'RELEASE_DEPENDENCY_MISMATCH', 'pyarrow': 'RELEASE_DEPENDENCY_MISMATCH',
+    'software_version': 'RELEASE_SOFTWARE_VERSION_MISMATCH',
+    'code_revision': 'RELEASE_GIT_REVISION_MISMATCH',
+}
+_MISSING = object()
+
+
+def _provenance_field_code(field: str) -> str:
+    return _PROVENANCE_FIELD_CODES.get(field, 'RELEASE_PROVENANCE_MISMATCH')
+
+
+def _validate_provenance(manifest_env: dict, spec_prov: dict,
+                         failures: list[str], warnings: list[str]) -> None:
+    """Field-by-field provenance validation with actionable diagnostics.
+
+    Only fields actually recorded on either side are compared. Missing
+    provenance fields never silently pass: a field recorded in one side but
+    absent from the other is reported. The legacy pre-Git format (no Git
+    fields on either side) is compared on its recorded fields. A dirty working
+    tree is recorded as a non-blocking warning.
+    """
+    manifest_env = manifest_env or {}
+    spec_prov = spec_prov or {}
+    all_fields = sorted(set(spec_prov) | set(manifest_env))
+    for field in all_fields:
+        expected = spec_prov.get(field, _MISSING)
+        actual = manifest_env.get(field, _MISSING)
+        if expected is _MISSING or actual is _MISSING:
+            failures.append(f'MISSING_PROVENANCE_FIELD:{field}'
+                            f' (expected={expected!r}, actual={actual!r})')
+        elif expected != actual:
+            failures.append(f'{_provenance_field_code(field)}:{field}'
+                            f' (expected={expected!r}, actual={actual!r})')
+    if (manifest_env or {}).get('git_dirty') or (spec_prov or {}).get('git_dirty'):
+        warnings.append('DIRTY_WORKING_TREE')
+
 
 def _safe_path(root: Path, relative: str) -> Path:
     path=(root/relative).resolve()
@@ -44,7 +89,7 @@ def audit_dataset(root, spec: dict, *, batch_size: int = 32) -> dict:
     expected=sha256(canonical_json({k:v for k,v in manifest.items() if k!='manifest_sha256'}).encode()).hexdigest()
     if manifest.get('manifest_sha256')!=expected:fail('MANIFEST_DIGEST_MISMATCH')
     if manifest.get('configuration')!=spec['generation']:fail('RELEASE_CONFIGURATION_MISMATCH')
-    if manifest.get('environment')!=spec['provenance']:fail('RELEASE_ENVIRONMENT_MISMATCH')
+    _validate_provenance(manifest.get('environment'),spec.get('provenance'),failures,warnings)
     if manifest.get('status')!='COMPLETE':fail('RUN_NOT_COMPLETE')
     classes=Counter(); family_classes=defaultdict(Counter); initial=defaultdict(Counter); marginal=defaultdict(Counter)
     gates=defaultdict(Counter); controls=defaultdict(Counter); topologies=Counter(); splits=defaultdict(Counter); families_split=defaultdict(Counter)
